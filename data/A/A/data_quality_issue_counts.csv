@@ -1,0 +1,3 @@
+field,issue,n_flagged_development_rows
+BsmtFinType2,NA category despite positive basement area,1
+MasVnrType,None category despite positive veneer area,5

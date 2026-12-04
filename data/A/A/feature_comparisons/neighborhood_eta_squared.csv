@@ -1,0 +1,2 @@
+feature,n_development,n_groups,eta_squared,between_group_sum_of_squares,total_sum_of_squares,interpretation
+Neighborhood,1168,25,0.5837619451901126,106.93044173052623,183.17473862689423,Descriptive within-development log-price association; not CV and not causal
