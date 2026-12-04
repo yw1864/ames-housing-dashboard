@@ -1,0 +1,67 @@
+{
+  "specification_sha256": "84b54faf410fec4aa3d2e890332cd708d72bbdd911e0724d7ea59aa24bdc27f4",
+  "fit_started_at_utc": "2026-12-03T21:23:12.017613+00:00",
+  "fit_completed_at_utc": "2026-12-03T21:23:25.085542+00:00",
+  "fit_elapsed_seconds": 13.067932137999378,
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "models": [
+    {
+      "model": "Baseline OLS",
+      "training_rows": 1168,
+      "selected_parameters": {},
+      "tuning_mean_log_RMSE": null,
+      "parameter_configurations": 1,
+      "fit_seconds": 0.006726522999088047
+    },
+    {
+      "model": "Expanded OLS",
+      "training_rows": 1168,
+      "selected_parameters": {},
+      "tuning_mean_log_RMSE": null,
+      "parameter_configurations": 1,
+      "fit_seconds": 0.008402894000028027
+    },
+    {
+      "model": "Ridge",
+      "training_rows": 1168,
+      "selected_parameters": {
+        "ridge__alpha": 0.1778279410038923
+      },
+      "tuning_mean_log_RMSE": 0.1403186200128409,
+      "parameter_configurations": 29,
+      "fit_seconds": 1.7931554389997473
+    },
+    {
+      "model": "Random forest",
+      "training_rows": 1168,
+      "selected_parameters": {
+        "randomforestregressor__max_features": 0.7,
+        "randomforestregressor__min_samples_leaf": 1
+      },
+      "tuning_mean_log_RMSE": 0.1534142205411669,
+      "parameter_configurations": 6,
+      "fit_seconds": 9.031927402000292
+    },
+    {
+      "model": "GAM",
+      "training_rows": 1168,
+      "selected_parameters": {
+        "ridge__alpha": 0.01778279410038923
+      },
+      "tuning_mean_log_RMSE": 0.1350928107693717,
+      "parameter_configurations": 29,
+      "fit_seconds": 2.2275348319999466
+    }
+  ],
+  "holdout_used_in_fitting": false,
+  "model_file_sha256": "b1fc15cbf7ee76269934743f3cfcedc748ec11147e065e54efe54efc7948499d",
+  "predictions_saved_at_utc": "2026-12-03T21:23:25.379709+00:00",
+  "blind_predictions_sha256": "2433970bac035cf3f6b227a6d1c6e1ff9fd844e234ad2ad68ded0a770d4bb16f"
+}

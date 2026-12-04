@@ -1,0 +1,4 @@
+feature,standardized_coefficient,coefficient_original_unit,interpreted_increase,predicted_percent_change
+GrLivArea,0.1539661941162832,0.00029552938473891526,100 square feet,2.9993960337025145
+OverallQual,0.17258827389885392,0.1267378184148594,1 quality point,13.511937136837807
+HouseAge,-0.10650754064385988,-0.0035969176176254333,10 years,-3.532997215623169

@@ -1,0 +1,6 @@
+fold,n_predictors,selected_variables,log_RMSE,MAE_USD
+1,12,GrLivArea|OverallQual|HouseAge|TotalBsmtSF|OverallCond|Neighborhood|BsmtFinSF1|GarageCars|MSZoning|KitchenAbvGr|Functional|ScreenPorch,0.22081493416838238,25933.393146515184
+2,8,GrLivArea|OverallQual|HouseAge|Neighborhood|OverallCond|GarageCars|BsmtFinType1|MSSubClass,0.13083568473011856,17578.182953580363
+3,8,GrLivArea|OverallQual|HouseAge|Neighborhood|OverallCond|GarageCars|MSZoning|BsmtFinType1,0.1482683379512434,19199.2808206735
+4,7,GrLivArea|OverallQual|HouseAge|Neighborhood|OverallCond|BsmtFullBath|GarageCars,0.1290347740093359,17190.08758349766
+5,9,GrLivArea|OverallQual|HouseAge|Neighborhood|OverallCond|GarageCars|BsmtFinType1|MSZoning|Fireplaces,0.12279910978616433,18212.825115360403

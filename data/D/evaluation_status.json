@@ -1,0 +1,37 @@
+{
+  "status": "completed",
+  "holdout_evaluated": true,
+  "first_evaluated_at_utc": "2026-12-03T21:23:26.823768+00:00",
+  "last_verified_at_utc": "2026-12-03T21:24:50.130299+00:00",
+  "last_run_mode": "validated saved final predictions",
+  "specification_sha256": "84b54faf410fec4aa3d2e890332cd708d72bbdd911e0724d7ea59aa24bdc27f4",
+  "development_rows": 1168,
+  "holdout_rows": 292,
+  "models": [
+    "Baseline OLS",
+    "Expanded OLS",
+    "Ridge",
+    "Random forest",
+    "GAM"
+  ],
+  "prediction_rows": 1460,
+  "bootstrap_replicates": 5000,
+  "outputs_sha256": {
+    "development_vs_holdout.csv": "ae480bee21359060c2cc2c1328188f638a330c801ab352ea3df66bf791f8c517",
+    "final_parameters.csv": "eca7dc7696ded09178a0946ebff1a4265a4cccafd8512a79453fb7358b03dfe4",
+    "holdout_metric_intervals.csv": "56f4c2465e11cdef67d43a17d40fd364b501ee62fc7d7083905323bbc9081d23",
+    "holdout_metrics.csv": "d10f865ba997c9a95f6d10d80ca19c5237329a418615397107b5ab0da5840ae6",
+    "holdout_pairwise_bootstrap.csv": "7270c895a2c9983259c716bc8edbfa7d6db1d690d189b8ef1078d333c6a1f384",
+    "holdout_predictions.csv": "1810eab39d1f466dc210e0da4688848a78b551f425399ca4dc9090ae673b855f",
+    "holdout_predictions_blind.csv": "2433970bac035cf3f6b227a6d1c6e1ff9fd844e234ad2ad68ded0a770d4bb16f",
+    "holdout_unseen_categories.csv": "438d6f2338d394b409ce1d2b79f0659e50657697dae83b16265807d43a405856"
+  },
+  "checks": {
+    "all_holdout_ids_original": true,
+    "no_development_overlap": true,
+    "all_rows_retained": true,
+    "no_duplicate_model_ids": true,
+    "frozen_protocol_matched": true,
+    "no_holdout_used_for_training": true
+  }
+}

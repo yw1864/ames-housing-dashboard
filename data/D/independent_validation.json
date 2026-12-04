@@ -1,0 +1,172 @@
+{
+  "audit_status": "PASS",
+  "audited_at_utc": "2026-12-03T21:26:10.153652+00:00",
+  "scope": "Independent saved-result recomputation; no model fitting. Loaded frozen fitted pipelines only to inspect statistics and regenerate predictions.",
+  "source_directory": "Local Project_Final_1.0 analysis run",
+  "specification_sha256": "84b54faf410fec4aa3d2e890332cd708d72bbdd911e0724d7ea59aa24bdc27f4",
+  "checks": {
+    "raw_development_values_match": true,
+    "ids_and_split_match": true,
+    "holdout_targets_match_raw_by_id": true,
+    "blind_and_scored_predictions_match": true,
+    "all_metrics_recomputed": true,
+    "paired_bootstrap_reproduced_independently": true,
+    "individual_intervals_reproduced": true,
+    "all_final_scalers_saw_1168_development_rows": true,
+    "imputation_scaling_encoding_knots_from_development": true,
+    "saved_pipeline_predictions_match": true,
+    "chronology_correct": true,
+    "source_and_output_hashes_match": true
+  },
+  "fold_counts": {
+    "1": 234,
+    "2": 234,
+    "3": 234,
+    "4": 233,
+    "5": 233
+  },
+  "metrics": [
+    {
+      "model": "Baseline OLS",
+      "n_holdout": 292,
+      "log_RMSE": 0.21024155843575132,
+      "MAE_USD": 26565.810638807674,
+      "MAPE_pct": 16.220488619523017,
+      "within_10pct": 47.26027397260274,
+      "within_20pct": 75.68493150684931,
+      "R2_log": 0.7376190785984609
+    },
+    {
+      "model": "Expanded OLS",
+      "n_holdout": 292,
+      "log_RMSE": 0.17015058890337537,
+      "MAE_USD": 20377.134164909072,
+      "MAPE_pct": 12.207299889776335,
+      "within_10pct": 59.93150684931507,
+      "within_20pct": 81.84931506849315,
+      "R2_log": 0.828145055586673
+    },
+    {
+      "model": "Ridge",
+      "n_holdout": 292,
+      "log_RMSE": 0.16955532032736215,
+      "MAE_USD": 20380.169773687827,
+      "MAPE_pct": 12.204633553476533,
+      "within_10pct": 59.58904109589041,
+      "within_20pct": 82.1917808219178,
+      "R2_log": 0.8293454146529626
+    },
+    {
+      "model": "Random forest",
+      "n_holdout": 292,
+      "log_RMSE": 0.1620178703217728,
+      "MAE_USD": 20082.422509855474,
+      "MAPE_pct": 11.718428698387717,
+      "within_10pct": 58.9041095890411,
+      "within_20pct": 84.24657534246575,
+      "R2_log": 0.8441808047825817
+    },
+    {
+      "model": "GAM",
+      "n_holdout": 292,
+      "log_RMSE": 0.159959517185609,
+      "MAE_USD": 19597.095440506673,
+      "MAPE_pct": 11.637674445917384,
+      "within_10pct": 61.986301369863014,
+      "within_20pct": 85.61643835616438,
+      "R2_log": 0.8481148593203984
+    }
+  ],
+  "planned_comparisons": [
+    {
+      "role": "Primary",
+      "candidate": "Expanded OLS",
+      "reference": "Baseline OLS",
+      "metric": "log_RMSE",
+      "difference": -0.04009096953237595,
+      "ci_low": -0.05600711274142937,
+      "ci_high": -0.02379173996067063,
+      "interval_contains_zero": false
+    },
+    {
+      "role": "Primary",
+      "candidate": "Expanded OLS",
+      "reference": "Baseline OLS",
+      "metric": "MAE_USD",
+      "difference": -6188.676473898602,
+      "ci_low": -8672.004980380018,
+      "ci_high": -3835.0350442707886,
+      "interval_contains_zero": false
+    },
+    {
+      "role": "Secondary",
+      "candidate": "GAM",
+      "reference": "Expanded OLS",
+      "metric": "log_RMSE",
+      "difference": -0.01019107171776637,
+      "ci_low": -0.024242686273493845,
+      "ci_high": 0.0007829386758971996,
+      "interval_contains_zero": true
+    },
+    {
+      "role": "Secondary",
+      "candidate": "GAM",
+      "reference": "Expanded OLS",
+      "metric": "MAE_USD",
+      "difference": -780.0387244023987,
+      "ci_low": -2522.9606771517183,
+      "ci_high": 659.1913705651123,
+      "interval_contains_zero": true
+    }
+  ],
+  "pipeline_checks": [
+    {
+      "model": "Baseline OLS",
+      "scaler_training_rows": 1168,
+      "processed_features": 3,
+      "max_abs_prediction_difference": 1.7763568394002505e-15,
+      "fitted_development_statistics_match": true
+    },
+    {
+      "model": "Expanded OLS",
+      "scaler_training_rows": 1168,
+      "processed_features": 37,
+      "max_abs_prediction_difference": 1.7763568394002505e-15,
+      "fitted_development_statistics_match": true
+    },
+    {
+      "model": "Ridge",
+      "scaler_training_rows": 1168,
+      "processed_features": 37,
+      "max_abs_prediction_difference": 1.7763568394002505e-15,
+      "fitted_development_statistics_match": true
+    },
+    {
+      "model": "Random forest",
+      "scaler_training_rows": 1168,
+      "processed_features": 37,
+      "max_abs_prediction_difference": 3.552713678800501e-15,
+      "fitted_development_statistics_match": true
+    },
+    {
+      "model": "GAM",
+      "scaler_training_rows": 1168,
+      "processed_features": 57,
+      "max_abs_prediction_difference": 1.7763568394002505e-15,
+      "fitted_development_statistics_match": true
+    }
+  ],
+  "timeline_utc": {
+    "frozen": "2026-12-03T21:23:12.008709+00:00",
+    "fit_started": "2026-12-03T21:23:12.017613+00:00",
+    "fit_completed": "2026-12-03T21:23:25.085542+00:00",
+    "predictions_saved": "2026-12-03T21:23:25.379709+00:00",
+    "first_evaluated": "2026-12-03T21:23:26.823768+00:00"
+  },
+  "unseen_categories": [],
+  "bootstrap": {
+    "replicates": 5000,
+    "seed": 2026,
+    "implementation": "Independent sequential row draws; recompute model metrics directly from raw truth and aligned saved predictions; percentile intervals"
+  }
+}

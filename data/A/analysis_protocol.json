@@ -1,0 +1,80 @@
+{
+  "project": "Housing prices and model interpretation",
+  "task": "A: data understanding, preprocessing, baseline",
+  "data_file": "Project_Data/train.csv",
+  "train_sha256": "1e18addf81e5e4d347cc17ee6075bbe4a42b7fa26b9e5b063e8f692a5f929d41",
+  "seed": 2026,
+  "holdout_fraction": 0.2,
+  "n_total": 1460,
+  "n_development": 1168,
+  "n_holdout": 292,
+  "cv": {
+    "type": "KFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 2026
+  },
+  "target": "natural log of SalePrice",
+  "baseline_features": [
+    "GrLivArea",
+    "OverallQual",
+    "HouseAge"
+  ],
+  "diagnostic_provenance": {
+    "baseline_origin": "Retained from the original Task A",
+    "supplementary_diagnostics_timing": "Designed after reviewing Task B forward-selection results",
+    "candidate_panel_status": "Exploratory; explicit for reproducibility, not preregistered",
+    "same_dimension_comparisons": "Added during subsequent Task A review after the original A and B results",
+    "evaluation_scope": "Development-only, not independent confirmation of Task B selection"
+  },
+  "feature_comparisons": {
+    "scope": "Listed size, quality, age, and location alternatives; not all 79 predictors",
+    "quality_encoding": "Po=1, Fa=2, TA=3, Gd=4, Ex=5 with one-hot sensitivity checks",
+    "age_definitions": {
+      "HouseAge": "YrSold-YearBuilt",
+      "RemodAge": "YrSold-YearRemodAdd"
+    },
+    "neighborhood_eta_squared": "Development descriptive between-group SS / total SS on natural log-price",
+    "rank_scope": "Only the listed primary single-feature candidates",
+    "tables": "Task_A_outputs/feature_comparisons",
+    "figures": "Task_A_outputs/figures/feature_comparisons"
+  },
+  "task_a_builder_support": {
+    "features": [
+      "GrLivArea",
+      "OverallQual",
+      "HouseAge",
+      "Neighborhood",
+      "GarageCars",
+      "TotalBsmtSF",
+      "FullBath",
+      "LotArea"
+    ],
+    "purpose": "Internal HouseFeatureBuilder schema and original descriptive EDA only",
+    "scope": "Not Task B's selected inputs and not the full A8a comparison panel",
+    "task_b_feature_source": "Task B's own feature-selection results"
+  },
+  "deprecated_interfaces_removed": [
+    "EXPANDED_FEATURES",
+    "make_shared_preprocessor",
+    "shared_preprocessor",
+    "analysis_protocol.json:expanded_features"
+  ],
+  "relationship_diagnostics": {
+    "scope": "Post-Task-B supplementary exploratory checks on development rows only",
+    "selection_claim": "No claim that the original three features are an optimal subset",
+    "fixed_comparisons": "Remove each baseline variable; add each pairwise interaction or all three",
+    "evaluation": "Original five folds, fold-fitted preprocessing, pooled OOF metrics",
+    "tables": "Task_A_outputs/relationships",
+    "figures": "Task_A_outputs/figures/relationships"
+  },
+  "primary_metric": "sqrt(mean((log(y) - predicted_log_y)**2))",
+  "secondary_metric": "mean(abs(y - exp(predicted_log_y)))",
+  "feature_engineering": "HouseAge = YrSold - YearBuilt",
+  "numeric_preprocessing": "training-fold median imputation and StandardScaler",
+  "categorical_preprocessing": "Unknown missing label; one-hot, drop first, ignore unseen levels",
+  "outlier_policy": "retain all rows; flags are descriptive",
+  "retransformation": "exp without a smearing correction",
+  "holdout_evaluated": false,
+  "holdout_evaluation_scope": "Task A only; project final assessment is recorded under Task D."
+}

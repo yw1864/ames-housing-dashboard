@@ -1,0 +1,643 @@
+{
+  "frozen_at_utc": "2026-12-03T21:23:12.008709+00:00",
+  "specification_sha256": "84b54faf410fec4aa3d2e890332cd708d72bbdd911e0724d7ea59aa24bdc27f4",
+  "specification": {
+    "specification_version": 1,
+    "seed": 2026,
+    "development_rows": 1168,
+    "holdout_rows": 292,
+    "models": [
+      "Baseline OLS",
+      "Expanded OLS",
+      "Ridge",
+      "Random forest",
+      "GAM"
+    ],
+    "baseline_features": [
+      "GrLivArea",
+      "OverallQual",
+      "HouseAge"
+    ],
+    "expanded_features": [
+      "GrLivArea",
+      "OverallQual",
+      "HouseAge",
+      "Neighborhood",
+      "OverallCond",
+      "GarageCars",
+      "BsmtExposure",
+      "MSZoning"
+    ],
+    "numeric_features": [
+      "GrLivArea",
+      "OverallQual",
+      "HouseAge",
+      "OverallCond",
+      "GarageCars"
+    ],
+    "categorical_features": [
+      "Neighborhood",
+      "BsmtExposure",
+      "MSZoning"
+    ],
+    "feature_preparation": "HouseAge=YrSold-YearBuilt; numeric coercion; categorical empty/NA to Unknown, as in Task B",
+    "target": "natural log of SalePrice",
+    "retransformation": "exp(predicted_log_price); no smearing or clipping",
+    "outlier_policy": "retain all 292 original holdout sales",
+    "selection_scope": "fixed feature identities from development; no holdout-based choices",
+    "model_settings": {
+      "Baseline OLS": {
+        "memory": null,
+        "steps": [
+          [
+            "columntransformer",
+            "ColumnTransformer(transformers=[('numeric',\n                                 Pipeline(steps=[('simpleimputer',\n                                                  SimpleImputer(strategy='median')),\n                                                 ('standardscaler',\n                                                  StandardScaler())]),\n                                 ['GrLivArea', 'OverallQual', 'HouseAge'])])"
+          ],
+          [
+            "linearregression",
+            "LinearRegression()"
+          ]
+        ],
+        "transform_input": null,
+        "verbose": false,
+        "columntransformer": "ColumnTransformer(transformers=[('numeric',\n                                 Pipeline(steps=[('simpleimputer',\n                                                  SimpleImputer(strategy='median')),\n                                                 ('standardscaler',\n                                                  StandardScaler())]),\n                                 ['GrLivArea', 'OverallQual', 'HouseAge'])])",
+        "linearregression": "LinearRegression()",
+        "columntransformer__force_int_remainder_cols": "deprecated",
+        "columntransformer__n_jobs": null,
+        "columntransformer__remainder": "drop",
+        "columntransformer__sparse_threshold": 0.3,
+        "columntransformer__transformer_weights": null,
+        "columntransformer__transformers": [
+          [
+            "numeric",
+            "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('standardscaler', StandardScaler())])",
+            [
+              "GrLivArea",
+              "OverallQual",
+              "HouseAge"
+            ]
+          ]
+        ],
+        "columntransformer__verbose": false,
+        "columntransformer__verbose_feature_names_out": true,
+        "columntransformer__numeric": "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('standardscaler', StandardScaler())])",
+        "columntransformer__numeric__memory": null,
+        "columntransformer__numeric__steps": [
+          [
+            "simpleimputer",
+            "SimpleImputer(strategy='median')"
+          ],
+          [
+            "standardscaler",
+            "StandardScaler()"
+          ]
+        ],
+        "columntransformer__numeric__transform_input": null,
+        "columntransformer__numeric__verbose": false,
+        "columntransformer__numeric__simpleimputer": "SimpleImputer(strategy='median')",
+        "columntransformer__numeric__standardscaler": "StandardScaler()",
+        "columntransformer__numeric__simpleimputer__add_indicator": false,
+        "columntransformer__numeric__simpleimputer__copy": true,
+        "columntransformer__numeric__simpleimputer__fill_value": null,
+        "columntransformer__numeric__simpleimputer__keep_empty_features": false,
+        "columntransformer__numeric__simpleimputer__missing_values": NaN,
+        "columntransformer__numeric__simpleimputer__strategy": "median",
+        "columntransformer__numeric__standardscaler__copy": true,
+        "columntransformer__numeric__standardscaler__with_mean": true,
+        "columntransformer__numeric__standardscaler__with_std": true,
+        "linearregression__copy_X": true,
+        "linearregression__fit_intercept": true,
+        "linearregression__n_jobs": null,
+        "linearregression__positive": false,
+        "linearregression__tol": 1e-06
+      },
+      "Expanded OLS": {
+        "memory": null,
+        "steps": [
+          [
+            "columntransformer",
+            "ColumnTransformer(transformers=[('numeric',\n                                 Pipeline(steps=[('simpleimputer',\n                                                  SimpleImputer(strategy='median')),\n                                                 ('standardscaler',\n                                                  StandardScaler())]),\n                                 ['GrLivArea', 'OverallQual', 'HouseAge',\n                                  'OverallCond', 'GarageCars']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['Neighborhood', 'BsmtExposure', 'MSZoning'])])"
+          ],
+          [
+            "linearregression",
+            "LinearRegression()"
+          ]
+        ],
+        "transform_input": null,
+        "verbose": false,
+        "columntransformer": "ColumnTransformer(transformers=[('numeric',\n                                 Pipeline(steps=[('simpleimputer',\n                                                  SimpleImputer(strategy='median')),\n                                                 ('standardscaler',\n                                                  StandardScaler())]),\n                                 ['GrLivArea', 'OverallQual', 'HouseAge',\n                                  'OverallCond', 'GarageCars']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['Neighborhood', 'BsmtExposure', 'MSZoning'])])",
+        "linearregression": "LinearRegression()",
+        "columntransformer__force_int_remainder_cols": "deprecated",
+        "columntransformer__n_jobs": null,
+        "columntransformer__remainder": "drop",
+        "columntransformer__sparse_threshold": 0.3,
+        "columntransformer__transformer_weights": null,
+        "columntransformer__transformers": [
+          [
+            "numeric",
+            "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('standardscaler', StandardScaler())])",
+            [
+              "GrLivArea",
+              "OverallQual",
+              "HouseAge",
+              "OverallCond",
+              "GarageCars"
+            ]
+          ],
+          [
+            "categorical",
+            "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+            [
+              "Neighborhood",
+              "BsmtExposure",
+              "MSZoning"
+            ]
+          ]
+        ],
+        "columntransformer__verbose": false,
+        "columntransformer__verbose_feature_names_out": true,
+        "columntransformer__numeric": "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('standardscaler', StandardScaler())])",
+        "columntransformer__categorical": "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+        "columntransformer__numeric__memory": null,
+        "columntransformer__numeric__steps": [
+          [
+            "simpleimputer",
+            "SimpleImputer(strategy='median')"
+          ],
+          [
+            "standardscaler",
+            "StandardScaler()"
+          ]
+        ],
+        "columntransformer__numeric__transform_input": null,
+        "columntransformer__numeric__verbose": false,
+        "columntransformer__numeric__simpleimputer": "SimpleImputer(strategy='median')",
+        "columntransformer__numeric__standardscaler": "StandardScaler()",
+        "columntransformer__numeric__simpleimputer__add_indicator": false,
+        "columntransformer__numeric__simpleimputer__copy": true,
+        "columntransformer__numeric__simpleimputer__fill_value": null,
+        "columntransformer__numeric__simpleimputer__keep_empty_features": false,
+        "columntransformer__numeric__simpleimputer__missing_values": NaN,
+        "columntransformer__numeric__simpleimputer__strategy": "median",
+        "columntransformer__numeric__standardscaler__copy": true,
+        "columntransformer__numeric__standardscaler__with_mean": true,
+        "columntransformer__numeric__standardscaler__with_std": true,
+        "columntransformer__categorical__categories": "auto",
+        "columntransformer__categorical__drop": "first",
+        "columntransformer__categorical__dtype": "<class 'numpy.float64'>",
+        "columntransformer__categorical__feature_name_combiner": "concat",
+        "columntransformer__categorical__handle_unknown": "ignore",
+        "columntransformer__categorical__max_categories": null,
+        "columntransformer__categorical__min_frequency": null,
+        "columntransformer__categorical__sparse_output": false,
+        "linearregression__copy_X": true,
+        "linearregression__fit_intercept": true,
+        "linearregression__n_jobs": null,
+        "linearregression__positive": false,
+        "linearregression__tol": 1e-06
+      },
+      "Ridge": {
+        "cv": "Task_A_outputs/cv_folds.csv aligned by Id",
+        "error_score": "raise",
+        "estimator__memory": null,
+        "estimator__steps": [
+          [
+            "columntransformer",
+            "ColumnTransformer(transformers=[('numeric',\n                                 Pipeline(steps=[('simpleimputer',\n                                                  SimpleImputer(strategy='median')),\n                                                 ('standardscaler',\n                                                  StandardScaler())]),\n                                 ['GrLivArea', 'OverallQual', 'HouseAge',\n                                  'OverallCond', 'GarageCars']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['Neighborhood', 'BsmtExposure', 'MSZoning'])])"
+          ],
+          [
+            "ridge",
+            "Ridge()"
+          ]
+        ],
+        "estimator__transform_input": null,
+        "estimator__verbose": false,
+        "estimator__columntransformer": "ColumnTransformer(transformers=[('numeric',\n                                 Pipeline(steps=[('simpleimputer',\n                                                  SimpleImputer(strategy='median')),\n                                                 ('standardscaler',\n                                                  StandardScaler())]),\n                                 ['GrLivArea', 'OverallQual', 'HouseAge',\n                                  'OverallCond', 'GarageCars']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['Neighborhood', 'BsmtExposure', 'MSZoning'])])",
+        "estimator__ridge": "Ridge()",
+        "estimator__columntransformer__force_int_remainder_cols": "deprecated",
+        "estimator__columntransformer__n_jobs": null,
+        "estimator__columntransformer__remainder": "drop",
+        "estimator__columntransformer__sparse_threshold": 0.3,
+        "estimator__columntransformer__transformer_weights": null,
+        "estimator__columntransformer__transformers": [
+          [
+            "numeric",
+            "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('standardscaler', StandardScaler())])",
+            [
+              "GrLivArea",
+              "OverallQual",
+              "HouseAge",
+              "OverallCond",
+              "GarageCars"
+            ]
+          ],
+          [
+            "categorical",
+            "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+            [
+              "Neighborhood",
+              "BsmtExposure",
+              "MSZoning"
+            ]
+          ]
+        ],
+        "estimator__columntransformer__verbose": false,
+        "estimator__columntransformer__verbose_feature_names_out": true,
+        "estimator__columntransformer__numeric": "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('standardscaler', StandardScaler())])",
+        "estimator__columntransformer__categorical": "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+        "estimator__columntransformer__numeric__memory": null,
+        "estimator__columntransformer__numeric__steps": [
+          [
+            "simpleimputer",
+            "SimpleImputer(strategy='median')"
+          ],
+          [
+            "standardscaler",
+            "StandardScaler()"
+          ]
+        ],
+        "estimator__columntransformer__numeric__transform_input": null,
+        "estimator__columntransformer__numeric__verbose": false,
+        "estimator__columntransformer__numeric__simpleimputer": "SimpleImputer(strategy='median')",
+        "estimator__columntransformer__numeric__standardscaler": "StandardScaler()",
+        "estimator__columntransformer__numeric__simpleimputer__add_indicator": false,
+        "estimator__columntransformer__numeric__simpleimputer__copy": true,
+        "estimator__columntransformer__numeric__simpleimputer__fill_value": null,
+        "estimator__columntransformer__numeric__simpleimputer__keep_empty_features": false,
+        "estimator__columntransformer__numeric__simpleimputer__missing_values": NaN,
+        "estimator__columntransformer__numeric__simpleimputer__strategy": "median",
+        "estimator__columntransformer__numeric__standardscaler__copy": true,
+        "estimator__columntransformer__numeric__standardscaler__with_mean": true,
+        "estimator__columntransformer__numeric__standardscaler__with_std": true,
+        "estimator__columntransformer__categorical__categories": "auto",
+        "estimator__columntransformer__categorical__drop": "first",
+        "estimator__columntransformer__categorical__dtype": "<class 'numpy.float64'>",
+        "estimator__columntransformer__categorical__feature_name_combiner": "concat",
+        "estimator__columntransformer__categorical__handle_unknown": "ignore",
+        "estimator__columntransformer__categorical__max_categories": null,
+        "estimator__columntransformer__categorical__min_frequency": null,
+        "estimator__columntransformer__categorical__sparse_output": false,
+        "estimator__ridge__alpha": 1.0,
+        "estimator__ridge__copy_X": true,
+        "estimator__ridge__fit_intercept": true,
+        "estimator__ridge__max_iter": null,
+        "estimator__ridge__positive": false,
+        "estimator__ridge__random_state": null,
+        "estimator__ridge__solver": "auto",
+        "estimator__ridge__tol": 0.0001,
+        "estimator": "Pipeline(steps=[('columntransformer',\n                 ColumnTransformer(transformers=[('numeric',\n                                                  Pipeline(steps=[('simpleimputer',\n                                                                   SimpleImputer(strategy='median')),\n                                                                  ('standardscaler',\n                                                                   StandardScaler())]),\n                                                  ['GrLivArea', 'OverallQual',\n                                                   'HouseAge', 'OverallCond',\n                                                   'GarageCars']),\n                                                 ('categorical',\n                                                  OneHotEncoder(drop='first',\n                                                                handle_unknown='ignore',\n                                                                sparse_output=False),\n                                                  ['Neighborhood',\n                                                   'BsmtExposure',\n                                                   'MSZoning'])])),\n                ('ridge', Ridge())])",
+        "n_jobs": null,
+        "param_grid": {
+          "ridge__alpha": [
+            0.001,
+            0.0017782794100389228,
+            0.0031622776601683794,
+            0.005623413251903491,
+            0.01,
+            0.01778279410038923,
+            0.03162277660168379,
+            0.056234132519034905,
+            0.1,
+            0.1778279410038923,
+            0.31622776601683794,
+            0.5623413251903491,
+            1.0,
+            1.7782794100389228,
+            3.1622776601683795,
+            5.62341325190349,
+            10.0,
+            17.78279410038923,
+            31.622776601683793,
+            56.23413251903491,
+            100.0,
+            177.82794100389228,
+            316.2277660168379,
+            562.341325190349,
+            1000.0,
+            1778.2794100389228,
+            3162.2776601683795,
+            5623.413251903491,
+            10000.0
+          ]
+        },
+        "pre_dispatch": "2*n_jobs",
+        "refit": true,
+        "return_train_score": false,
+        "scoring": "neg_root_mean_squared_error",
+        "verbose": 0
+      },
+      "Random forest": {
+        "cv": "Task_A_outputs/cv_folds.csv aligned by Id",
+        "error_score": "raise",
+        "estimator__memory": null,
+        "estimator__steps": [
+          [
+            "columntransformer",
+            "ColumnTransformer(transformers=[('numeric',\n                                 Pipeline(steps=[('simpleimputer',\n                                                  SimpleImputer(strategy='median')),\n                                                 ('standardscaler',\n                                                  StandardScaler())]),\n                                 ['GrLivArea', 'OverallQual', 'HouseAge',\n                                  'OverallCond', 'GarageCars']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['Neighborhood', 'BsmtExposure', 'MSZoning'])])"
+          ],
+          [
+            "randomforestregressor",
+            "RandomForestRegressor(n_estimators=150, n_jobs=2, random_state=2026)"
+          ]
+        ],
+        "estimator__transform_input": null,
+        "estimator__verbose": false,
+        "estimator__columntransformer": "ColumnTransformer(transformers=[('numeric',\n                                 Pipeline(steps=[('simpleimputer',\n                                                  SimpleImputer(strategy='median')),\n                                                 ('standardscaler',\n                                                  StandardScaler())]),\n                                 ['GrLivArea', 'OverallQual', 'HouseAge',\n                                  'OverallCond', 'GarageCars']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['Neighborhood', 'BsmtExposure', 'MSZoning'])])",
+        "estimator__randomforestregressor": "RandomForestRegressor(n_estimators=150, n_jobs=2, random_state=2026)",
+        "estimator__columntransformer__force_int_remainder_cols": "deprecated",
+        "estimator__columntransformer__n_jobs": null,
+        "estimator__columntransformer__remainder": "drop",
+        "estimator__columntransformer__sparse_threshold": 0.3,
+        "estimator__columntransformer__transformer_weights": null,
+        "estimator__columntransformer__transformers": [
+          [
+            "numeric",
+            "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('standardscaler', StandardScaler())])",
+            [
+              "GrLivArea",
+              "OverallQual",
+              "HouseAge",
+              "OverallCond",
+              "GarageCars"
+            ]
+          ],
+          [
+            "categorical",
+            "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+            [
+              "Neighborhood",
+              "BsmtExposure",
+              "MSZoning"
+            ]
+          ]
+        ],
+        "estimator__columntransformer__verbose": false,
+        "estimator__columntransformer__verbose_feature_names_out": true,
+        "estimator__columntransformer__numeric": "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('standardscaler', StandardScaler())])",
+        "estimator__columntransformer__categorical": "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+        "estimator__columntransformer__numeric__memory": null,
+        "estimator__columntransformer__numeric__steps": [
+          [
+            "simpleimputer",
+            "SimpleImputer(strategy='median')"
+          ],
+          [
+            "standardscaler",
+            "StandardScaler()"
+          ]
+        ],
+        "estimator__columntransformer__numeric__transform_input": null,
+        "estimator__columntransformer__numeric__verbose": false,
+        "estimator__columntransformer__numeric__simpleimputer": "SimpleImputer(strategy='median')",
+        "estimator__columntransformer__numeric__standardscaler": "StandardScaler()",
+        "estimator__columntransformer__numeric__simpleimputer__add_indicator": false,
+        "estimator__columntransformer__numeric__simpleimputer__copy": true,
+        "estimator__columntransformer__numeric__simpleimputer__fill_value": null,
+        "estimator__columntransformer__numeric__simpleimputer__keep_empty_features": false,
+        "estimator__columntransformer__numeric__simpleimputer__missing_values": NaN,
+        "estimator__columntransformer__numeric__simpleimputer__strategy": "median",
+        "estimator__columntransformer__numeric__standardscaler__copy": true,
+        "estimator__columntransformer__numeric__standardscaler__with_mean": true,
+        "estimator__columntransformer__numeric__standardscaler__with_std": true,
+        "estimator__columntransformer__categorical__categories": "auto",
+        "estimator__columntransformer__categorical__drop": "first",
+        "estimator__columntransformer__categorical__dtype": "<class 'numpy.float64'>",
+        "estimator__columntransformer__categorical__feature_name_combiner": "concat",
+        "estimator__columntransformer__categorical__handle_unknown": "ignore",
+        "estimator__columntransformer__categorical__max_categories": null,
+        "estimator__columntransformer__categorical__min_frequency": null,
+        "estimator__columntransformer__categorical__sparse_output": false,
+        "estimator__randomforestregressor__bootstrap": true,
+        "estimator__randomforestregressor__ccp_alpha": 0.0,
+        "estimator__randomforestregressor__criterion": "squared_error",
+        "estimator__randomforestregressor__max_depth": null,
+        "estimator__randomforestregressor__max_features": 1.0,
+        "estimator__randomforestregressor__max_leaf_nodes": null,
+        "estimator__randomforestregressor__max_samples": null,
+        "estimator__randomforestregressor__min_impurity_decrease": 0.0,
+        "estimator__randomforestregressor__min_samples_leaf": 1,
+        "estimator__randomforestregressor__min_samples_split": 2,
+        "estimator__randomforestregressor__min_weight_fraction_leaf": 0.0,
+        "estimator__randomforestregressor__monotonic_cst": null,
+        "estimator__randomforestregressor__n_estimators": 150,
+        "estimator__randomforestregressor__n_jobs": 2,
+        "estimator__randomforestregressor__oob_score": false,
+        "estimator__randomforestregressor__random_state": 2026,
+        "estimator__randomforestregressor__verbose": 0,
+        "estimator__randomforestregressor__warm_start": false,
+        "estimator": "Pipeline(steps=[('columntransformer',\n                 ColumnTransformer(transformers=[('numeric',\n                                                  Pipeline(steps=[('simpleimputer',\n                                                                   SimpleImputer(strategy='median')),\n                                                                  ('standardscaler',\n                                                                   StandardScaler())]),\n                                                  ['GrLivArea', 'OverallQual',\n                                                   'HouseAge', 'OverallCond',\n                                                   'GarageCars']),\n                                                 ('categorical',\n                                                  OneHotEncoder(drop='first',\n                                                                handle_unknown='ignore',\n                                                                sparse_output=False),\n                                                  ['Neighborhood',\n                                                   'BsmtExposure',\n                                                   'MSZoning'])])),\n                ('randomforestregressor',\n                 RandomForestRegressor(n_estimators=150, n_jobs=2,\n                                       random_state=2026))])",
+        "n_jobs": null,
+        "param_grid": {
+          "randomforestregressor__min_samples_leaf": [
+            1,
+            3,
+            7
+          ],
+          "randomforestregressor__max_features": [
+            0.7,
+            1.0
+          ]
+        },
+        "pre_dispatch": "2*n_jobs",
+        "refit": true,
+        "return_train_score": false,
+        "scoring": "neg_root_mean_squared_error",
+        "verbose": 0
+      },
+      "GAM": {
+        "cv": "Task_A_outputs/cv_folds.csv aligned by Id",
+        "error_score": "raise",
+        "estimator__memory": null,
+        "estimator__steps": [
+          [
+            "columntransformer",
+            "ColumnTransformer(transformers=[('numeric',\n                                 Pipeline(steps=[('simpleimputer',\n                                                  SimpleImputer(strategy='median')),\n                                                 ('splinetransformer',\n                                                  SplineTransformer(include_bias=False,\n                                                                    knots='quantile',\n                                                                    n_knots=4)),\n                                                 ('standardscaler',\n                                                  StandardScaler())]),\n                                 ['GrLivArea', 'OverallQual', 'HouseAge',\n                                  'OverallCond', 'GarageCars']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['Neighborhood', 'BsmtExposure', 'MSZoning'])])"
+          ],
+          [
+            "ridge",
+            "Ridge()"
+          ]
+        ],
+        "estimator__transform_input": null,
+        "estimator__verbose": false,
+        "estimator__columntransformer": "ColumnTransformer(transformers=[('numeric',\n                                 Pipeline(steps=[('simpleimputer',\n                                                  SimpleImputer(strategy='median')),\n                                                 ('splinetransformer',\n                                                  SplineTransformer(include_bias=False,\n                                                                    knots='quantile',\n                                                                    n_knots=4)),\n                                                 ('standardscaler',\n                                                  StandardScaler())]),\n                                 ['GrLivArea', 'OverallQual', 'HouseAge',\n                                  'OverallCond', 'GarageCars']),\n                                ('categorical',\n                                 OneHotEncoder(drop='first',\n                                               handle_unknown='ignore',\n                                               sparse_output=False),\n                                 ['Neighborhood', 'BsmtExposure', 'MSZoning'])])",
+        "estimator__ridge": "Ridge()",
+        "estimator__columntransformer__force_int_remainder_cols": "deprecated",
+        "estimator__columntransformer__n_jobs": null,
+        "estimator__columntransformer__remainder": "drop",
+        "estimator__columntransformer__sparse_threshold": 0.3,
+        "estimator__columntransformer__transformer_weights": null,
+        "estimator__columntransformer__transformers": [
+          [
+            "numeric",
+            "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('splinetransformer',\n                 SplineTransformer(include_bias=False, knots='quantile',\n                                   n_knots=4)),\n                ('standardscaler', StandardScaler())])",
+            [
+              "GrLivArea",
+              "OverallQual",
+              "HouseAge",
+              "OverallCond",
+              "GarageCars"
+            ]
+          ],
+          [
+            "categorical",
+            "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+            [
+              "Neighborhood",
+              "BsmtExposure",
+              "MSZoning"
+            ]
+          ]
+        ],
+        "estimator__columntransformer__verbose": false,
+        "estimator__columntransformer__verbose_feature_names_out": true,
+        "estimator__columntransformer__numeric": "Pipeline(steps=[('simpleimputer', SimpleImputer(strategy='median')),\n                ('splinetransformer',\n                 SplineTransformer(include_bias=False, knots='quantile',\n                                   n_knots=4)),\n                ('standardscaler', StandardScaler())])",
+        "estimator__columntransformer__categorical": "OneHotEncoder(drop='first', handle_unknown='ignore', sparse_output=False)",
+        "estimator__columntransformer__numeric__memory": null,
+        "estimator__columntransformer__numeric__steps": [
+          [
+            "simpleimputer",
+            "SimpleImputer(strategy='median')"
+          ],
+          [
+            "splinetransformer",
+            "SplineTransformer(include_bias=False, knots='quantile', n_knots=4)"
+          ],
+          [
+            "standardscaler",
+            "StandardScaler()"
+          ]
+        ],
+        "estimator__columntransformer__numeric__transform_input": null,
+        "estimator__columntransformer__numeric__verbose": false,
+        "estimator__columntransformer__numeric__simpleimputer": "SimpleImputer(strategy='median')",
+        "estimator__columntransformer__numeric__splinetransformer": "SplineTransformer(include_bias=False, knots='quantile', n_knots=4)",
+        "estimator__columntransformer__numeric__standardscaler": "StandardScaler()",
+        "estimator__columntransformer__numeric__simpleimputer__add_indicator": false,
+        "estimator__columntransformer__numeric__simpleimputer__copy": true,
+        "estimator__columntransformer__numeric__simpleimputer__fill_value": null,
+        "estimator__columntransformer__numeric__simpleimputer__keep_empty_features": false,
+        "estimator__columntransformer__numeric__simpleimputer__missing_values": NaN,
+        "estimator__columntransformer__numeric__simpleimputer__strategy": "median",
+        "estimator__columntransformer__numeric__splinetransformer__degree": 3,
+        "estimator__columntransformer__numeric__splinetransformer__extrapolation": "constant",
+        "estimator__columntransformer__numeric__splinetransformer__handle_missing": "error",
+        "estimator__columntransformer__numeric__splinetransformer__include_bias": false,
+        "estimator__columntransformer__numeric__splinetransformer__knots": "quantile",
+        "estimator__columntransformer__numeric__splinetransformer__n_knots": 4,
+        "estimator__columntransformer__numeric__splinetransformer__order": "C",
+        "estimator__columntransformer__numeric__splinetransformer__sparse_output": false,
+        "estimator__columntransformer__numeric__standardscaler__copy": true,
+        "estimator__columntransformer__numeric__standardscaler__with_mean": true,
+        "estimator__columntransformer__numeric__standardscaler__with_std": true,
+        "estimator__columntransformer__categorical__categories": "auto",
+        "estimator__columntransformer__categorical__drop": "first",
+        "estimator__columntransformer__categorical__dtype": "<class 'numpy.float64'>",
+        "estimator__columntransformer__categorical__feature_name_combiner": "concat",
+        "estimator__columntransformer__categorical__handle_unknown": "ignore",
+        "estimator__columntransformer__categorical__max_categories": null,
+        "estimator__columntransformer__categorical__min_frequency": null,
+        "estimator__columntransformer__categorical__sparse_output": false,
+        "estimator__ridge__alpha": 1.0,
+        "estimator__ridge__copy_X": true,
+        "estimator__ridge__fit_intercept": true,
+        "estimator__ridge__max_iter": null,
+        "estimator__ridge__positive": false,
+        "estimator__ridge__random_state": null,
+        "estimator__ridge__solver": "auto",
+        "estimator__ridge__tol": 0.0001,
+        "estimator": "Pipeline(steps=[('columntransformer',\n                 ColumnTransformer(transformers=[('numeric',\n                                                  Pipeline(steps=[('simpleimputer',\n                                                                   SimpleImputer(strategy='median')),\n                                                                  ('splinetransformer',\n                                                                   SplineTransformer(include_bias=False,\n                                                                                     knots='quantile',\n                                                                                     n_knots=4)),\n                                                                  ('standardscaler',\n                                                                   StandardScaler())]),\n                                                  ['GrLivArea', 'OverallQual',\n                                                   'HouseAge', 'OverallCond',\n                                                   'GarageCars']),\n                                                 ('categorical',\n                                                  OneHotEncoder(drop='first',\n                                                                handle_unknown='ignore',\n                                                                sparse_output=False),\n                                                  ['Neighborhood',\n                                                   'BsmtExposure',\n                                                   'MSZoning'])])),\n                ('ridge', Ridge())])",
+        "n_jobs": null,
+        "param_grid": {
+          "ridge__alpha": [
+            0.001,
+            0.0017782794100389228,
+            0.0031622776601683794,
+            0.005623413251903491,
+            0.01,
+            0.01778279410038923,
+            0.03162277660168379,
+            0.056234132519034905,
+            0.1,
+            0.1778279410038923,
+            0.31622776601683794,
+            0.5623413251903491,
+            1.0,
+            1.7782794100389228,
+            3.1622776601683795,
+            5.62341325190349,
+            10.0,
+            17.78279410038923,
+            31.622776601683793,
+            56.23413251903491,
+            100.0,
+            177.82794100389228,
+            316.2277660168379,
+            562.341325190349,
+            1000.0,
+            1778.2794100389228,
+            3162.2776601683795,
+            5623.413251903491,
+            10000.0
+          ]
+        },
+        "pre_dispatch": "2*n_jobs",
+        "refit": true,
+        "return_train_score": false,
+        "scoring": "neg_root_mean_squared_error",
+        "verbose": 0
+      }
+    },
+    "cv_folds": 5,
+    "tuning_scoring": "neg_root_mean_squared_error",
+    "cv_aggregation": "mean fold RMSE for tuning; pooled RMSE for evaluation",
+    "final_refit": "all 1168 development rows",
+    "primary_metric": "log_RMSE",
+    "additional_metrics": [
+      "MAE_USD",
+      "MAPE_pct",
+      "within_10pct",
+      "within_20pct",
+      "R2_log"
+    ],
+    "comparisons": [
+      {
+        "role": "Primary",
+        "candidate": "Expanded OLS",
+        "reference": "Baseline OLS",
+        "sign": "candidate minus reference"
+      },
+      {
+        "role": "Secondary",
+        "candidate": "GAM",
+        "reference": "Expanded OLS",
+        "sign": "candidate minus reference"
+      }
+    ],
+    "bootstrap": {
+      "method": "paired iid row percentile bootstrap of fixed predictions",
+      "replicates": 5000,
+      "seed": 2026,
+      "confidence_level": 0.95,
+      "metrics": [
+        "log_RMSE",
+        "MAE_USD"
+      ],
+      "scope": "conditional on fitted models; no refitting/selection uncertainty; marginal intervals"
+    },
+    "source_sha256": {
+      "Project_Data/train.csv": "1e18addf81e5e4d347cc17ee6075bbe4a42b7fa26b9e5b063e8f692a5f929d41",
+      "Task_A_outputs/development_raw.csv": "b2b4540e65462fe5d945ee20aadc370d650a1d17432258cec9c1433f59742c12",
+      "Task_A_outputs/cv_folds.csv": "0f5fb18412a4f2bb2d76bb07c2d7a8888afc232b11d40c4dd5ec8e184e2e5f92",
+      "Task_A_outputs/split_manifest.csv": "7b201eaa4b51d955531cea20040f4e7d7fcd4fd4f65dde70f68cbf3d30fabda9"
+    }
+  },
+  "runtime_at_freeze": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "task": "B: predictor selection and model comparison",
+  "development_source": "Task_A_outputs/development_raw.csv",
+  "development_sha256": "b2b4540e65462fe5d945ee20aadc370d650a1d17432258cec9c1433f59742c12",
+  "cv_folds_source": "Task_A_outputs/cv_folds.csv",
+  "cv_folds_sha256": "0f5fb18412a4f2bb2d76bb07c2d7a8888afc232b11d40c4dd5ec8e184e2e5f92",
+  "seed": 2026,
+  "n_development": 1168,
+  "n_folds": 5,
+  "baseline_features": [
+    "GrLivArea",
+    "OverallQual",
+    "HouseAge"
+  ],
+  "expanded_features": [
+    "GrLivArea",
+    "OverallQual",
+    "HouseAge",
+    "Neighborhood",
+    "OverallCond",
+    "GarageCars",
+    "BsmtExposure",
+    "MSZoning"
+  ],
+  "models": [
+    "Baseline OLS",
+    "Expanded OLS",
+    "Ridge",
+    "Random forest",
+    "GAM"
+  ],
+  "target": "natural log of SalePrice",
+  "evaluation_scope": "Development comparison conditional on eight features selected on the full development sample",
+  "holdout_evaluated": false,
+  "holdout_evaluation_scope": "Task B only; project final assessment is recorded under Task D.",
+  "recomputed_selection": false,
+  "recomputed_models": false,
+  "recomputed_coefficients": false,
+  "validation": "Shared IDs/folds/targets, pooled and fold metrics, and Task A/B M0 predictions checked",
+  "robustness_files": [
+    "bootstrap_expanded_grid.csv",
+    "bootstrap_original_models.csv",
+    "categorical_coefficient_variability.csv",
+    "categorical_refit_coefficients.csv",
+    "drop_one_ols.csv",
+    "forest_expanded_grid_folds.csv",
+    "forest_expanded_grid_oof.csv",
+    "forward_candidates.csv",
+    "leave_one_neighborhood_out.csv",
+    "modeling_choices.csv",
+    "nested_selection_folds.csv",
+    "nested_selection_metrics.csv",
+    "robustness_metrics.csv",
+    "secondary_core_ols.csv",
+    "selection_frequency.csv"
+  ],
+  "recomputed_robustness": false,
+  "robustness_validation": "Candidate scope, nested folds/frequencies/pooled metrics, wider-forest IDs/folds, bootstrap point differences, and original-scope metrics checked"
+}

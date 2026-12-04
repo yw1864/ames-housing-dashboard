@@ -1,0 +1,6 @@
+model,training_rows,selected_parameters,tuning_mean_log_RMSE,parameter_configurations,fit_seconds
+Baseline OLS,1168,{},,1,0.006726522999088047
+Expanded OLS,1168,{},,1,0.008402894000028027
+Ridge,1168,"{""ridge__alpha"": 0.1778279410038923}",0.1403186200128409,29,1.7931554389997473
+Random forest,1168,"{""randomforestregressor__max_features"": 0.7, ""randomforestregressor__min_samples_leaf"": 1}",0.1534142205411669,6,9.031927402000292
+GAM,1168,"{""ridge__alpha"": 0.01778279410038923}",0.1350928107693717,29,2.2275348319999466

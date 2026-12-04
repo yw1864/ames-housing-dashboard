@@ -1,0 +1,758 @@
+{
+  "snapshot": "December 3, 2026",
+  "github_archive": "house-price-regression-team9-main(2).zip",
+  "dashboard_archive": "Ames_Dashboard(3).zip",
+  "scope": "Saved evidence only; no training, tuning, or new holdout evaluation. Original OOF rows are retained only for development diagnostic scatterplots. Final holdout views use recorded aggregate evidence.",
+  "files": [
+    {
+      "path": "data/A/data_dictionary.csv",
+      "source": "evidence/task_a/data_dictionary.csv",
+      "sha256": "56cd3d3d7c3f994cf070a5c1cdaf13616fe67518e4da4dfd863682e5d1530747"
+    },
+    {
+      "path": "data/A/baseline_cv_summary.csv",
+      "source": "evidence/task_a/baseline_cv_summary.csv",
+      "sha256": "80171ecac99d1b38271e7145e70c52a5f804f38269b75e01cd7ae94ee65e9b02"
+    },
+    {
+      "path": "data/A/baseline_coefficients.csv",
+      "source": "evidence/task_a/baseline_coefficients.csv",
+      "sha256": "472845e2375f4d2828803b6607949383a5555fc1e8399d71192eb84ca3e62f8e"
+    },
+    {
+      "path": "data/A/baseline_fold_coefficients.csv",
+      "source": "evidence/task_a/baseline_fold_coefficients.csv",
+      "sha256": "f499e159bee378b7567371a15baaecccedef00cb49095cf361e95538d62dccc6"
+    },
+    {
+      "path": "data/A/baseline_fold_metrics.csv",
+      "source": "evidence/task_a/baseline_fold_metrics.csv",
+      "sha256": "c285a25507b527e5d71d381b656ac9ffbc421f5e9ee7723128b2e75ccd5adf20"
+    },
+    {
+      "path": "data/A/baseline_oof_metrics.csv",
+      "source": "evidence/task_a/baseline_oof_metrics.csv",
+      "sha256": "3659ea9fe0b5b242b69b3c245bc9c29933e2c0ffac5ac20fc0edede6db2e47bb"
+    },
+    {
+      "path": "data/A/large_home_flag_summary.csv",
+      "source": "evidence/task_a/large_home_flag_summary.csv",
+      "sha256": "440c3667b9fbf7355e4e8fe811202c93422dc125c2ef32aaa453078eb5b2d381"
+    },
+    {
+      "path": "data/A/cv_folds.csv",
+      "source": "evidence/task_a/cv_folds.csv",
+      "sha256": "0f5fb18412a4f2bb2d76bb07c2d7a8888afc232b11d40c4dd5ec8e184e2e5f92"
+    },
+    {
+      "path": "data/A/data_quality_issue_counts.csv",
+      "source": "evidence/task_a/data_quality_issue_counts.csv",
+      "sha256": "e11a0b310289d5a398e1659c66da33300a9aa02e572ea35406d317faae7697a2"
+    },
+    {
+      "path": "data/A/split_manifest.csv",
+      "source": "evidence/task_a/split_manifest.csv",
+      "sha256": "7b201eaa4b51d955531cea20040f4e7d7fcd4fd4f65dde70f68cbf3d30fabda9"
+    },
+    {
+      "path": "data/A/missingness_audit.csv",
+      "source": "evidence/task_a/missingness_audit.csv",
+      "sha256": "0260f1aa67b7897f66b3e263073aa8562728a55b9575d972a1e0bdb9483a75f2"
+    },
+    {
+      "path": "data/A/runtime_versions.json",
+      "source": "evidence/task_a/runtime_versions.json",
+      "sha256": "108132b877a7c9dccff2f52e4920ba3d2c133cd6d040512223cafc3f3c63d03e"
+    },
+    {
+      "path": "data/A/core_feature_summary.csv",
+      "source": "evidence/task_a/core_feature_summary.csv",
+      "sha256": "dc71a947a8d41b29e7fcbb1f59599a5963c048ae4681db321aff350345b8118f"
+    },
+    {
+      "path": "data/A/analysis_protocol.json",
+      "source": "evidence/task_a/analysis_protocol.json",
+      "sha256": "722e34bf559ec7007d91e8956d00020cd7b0630ab468c6ff3594646b8a0d282c"
+    },
+    {
+      "path": "data/A/neighborhood_summary.csv",
+      "source": "evidence/task_a/neighborhood_summary.csv",
+      "sha256": "7ede03996a206435ac2479f1ff0889f6e00c126a659e7b89722e4ffd1ce37ead"
+    },
+    {
+      "path": "data/A/relationships/candidate_marginal_partial_correlations.csv",
+      "source": "evidence/task_a/relationships/candidate_marginal_partial_correlations.csv",
+      "sha256": "9c33216a46ea344d699e2688c98564f26cd293edcaf6dbbe03632c5ed1987aa3"
+    },
+    {
+      "path": "data/A/relationships/numeric_spearman_matrix.csv",
+      "source": "evidence/task_a/relationships/numeric_spearman_matrix.csv",
+      "sha256": "82c74b758d0fb15314af8b98d6438c68fbeaff3377bdee5eca188dd454070b01"
+    },
+    {
+      "path": "data/A/relationships/categorical_OOF_residual_summary.csv",
+      "source": "evidence/task_a/relationships/categorical_OOF_residual_summary.csv",
+      "sha256": "8669cbbba427e40d50e3fafca21edff8fa4d8bbac8602d38a1a9ede91f936fbb"
+    },
+    {
+      "path": "data/A/relationships/M0_prediction_equivalence.csv",
+      "source": "evidence/task_a/relationships/M0_prediction_equivalence.csv",
+      "sha256": "76fd8094abfe72bee22b06f372f6e3a1a5a59b15bf95bf26f807b49652f14fee"
+    },
+    {
+      "path": "data/A/relationships/core_ablation_oof_metrics.csv",
+      "source": "evidence/task_a/relationships/core_ablation_oof_metrics.csv",
+      "sha256": "0e51f6e456e24258f722c3572d5e6d59da53b93d1972f2dfbc4e25603df2a3f8"
+    },
+    {
+      "path": "data/A/relationships/core_ablation_fold_deltas.csv",
+      "source": "evidence/task_a/relationships/core_ablation_fold_deltas.csv",
+      "sha256": "2a7a7e2165f8f72121915cfd824e9ae0ac01b49ffa1b31bd80571b76a6a76ae9"
+    },
+    {
+      "path": "data/A/relationships/all_diagnostic_oof_metrics.csv",
+      "source": "evidence/task_a/relationships/all_diagnostic_oof_metrics.csv",
+      "sha256": "3e1804c78a12fafb2e3754e809d90c171153e641362e4a250220ac47b50c40c6"
+    },
+    {
+      "path": "data/A/relationships/interaction_oof_metrics.csv",
+      "source": "evidence/task_a/relationships/interaction_oof_metrics.csv",
+      "sha256": "6a91884496eed1b24b86e2b4b93f6aae1f4376843a09f55c8a7b27fc516e5a88"
+    },
+    {
+      "path": "data/A/relationships/all_diagnostic_fold_metrics.csv",
+      "source": "evidence/task_a/relationships/all_diagnostic_fold_metrics.csv",
+      "sha256": "5cde0676c146b436516b1f987609159aca0683e63dc6b335df9fdcaa206564ed"
+    },
+    {
+      "path": "data/A/relationships/numeric_pearson_matrix.csv",
+      "source": "evidence/task_a/relationships/numeric_pearson_matrix.csv",
+      "sha256": "7d1069ca8d46d7ffd1cbc6b69c84094198109f7f812662433fe1bea69d3c93f3"
+    },
+    {
+      "path": "data/A/relationships/core_partial_correlations_vif.csv",
+      "source": "evidence/task_a/relationships/core_partial_correlations_vif.csv",
+      "sha256": "57b753f910b1eedb657b40d27a5ae8c4b8addfb9c8d076380fd7484d1a7fefcd"
+    },
+    {
+      "path": "data/A/relationships/numeric_target_correlations.csv",
+      "source": "evidence/task_a/relationships/numeric_target_correlations.csv",
+      "sha256": "1f99dbc26e570d73489c8e7a3fd9d52a3da7e312d6118cd02b8f3bac7669c222"
+    },
+    {
+      "path": "data/A/relationships/core_ablation_fold_metrics.csv",
+      "source": "evidence/task_a/relationships/core_ablation_fold_metrics.csv",
+      "sha256": "e280ee67290182e6bc65bec23a1190414e7b8fa96d471f488347060cb8167d69"
+    },
+    {
+      "path": "data/A/relationships/interaction_fold_metrics.csv",
+      "source": "evidence/task_a/relationships/interaction_fold_metrics.csv",
+      "sha256": "906bcfcc8c079e764b226493038f74af4d146282d91e102d49c5d2d01c1bb499"
+    },
+    {
+      "path": "data/A/feature_comparisons/neighborhood_increment_cv_comparison.csv",
+      "source": "evidence/task_a/feature_comparisons/neighborhood_increment_cv_comparison.csv",
+      "sha256": "859f68174dcff17df9e96c39dd833dc846f1be4873e035fe205005f1ed761d74"
+    },
+    {
+      "path": "data/A/feature_comparisons/age_information_overlap.csv",
+      "source": "evidence/task_a/feature_comparisons/age_information_overlap.csv",
+      "sha256": "ed278e167867da789d2fc40bb4ef9c5bb4121663db907929d53685cfcc4c70bc"
+    },
+    {
+      "path": "data/A/feature_comparisons/single_feature_cv_comparison.csv",
+      "source": "evidence/task_a/feature_comparisons/single_feature_cv_comparison.csv",
+      "sha256": "943139878f218746eab21cd6a1d5b474dd10c7050754ecf92ea4d7d5dc44db1e"
+    },
+    {
+      "path": "data/A/feature_comparisons/neighborhood_increment_fold_metrics.csv",
+      "source": "evidence/task_a/feature_comparisons/neighborhood_increment_fold_metrics.csv",
+      "sha256": "953a2fdef09137b278e0e11d036a9d49d2347de1e5b7affb3be7ef64b42ff388"
+    },
+    {
+      "path": "data/A/feature_comparisons/age_baseline_replacement_comparison.csv",
+      "source": "evidence/task_a/feature_comparisons/age_baseline_replacement_comparison.csv",
+      "sha256": "2433180ad8c680900db57ce17370e7b4aebb76feb684315c12bd04dfa451d0d1"
+    },
+    {
+      "path": "data/A/feature_comparisons/neighborhood_M0_equivalence_check.csv",
+      "source": "evidence/task_a/feature_comparisons/neighborhood_M0_equivalence_check.csv",
+      "sha256": "76fd8094abfe72bee22b06f372f6e3a1a5a59b15bf95bf26f807b49652f14fee"
+    },
+    {
+      "path": "data/A/feature_comparisons/age_baseline_replacement_fold_metrics.csv",
+      "source": "evidence/task_a/feature_comparisons/age_baseline_replacement_fold_metrics.csv",
+      "sha256": "a5d9da607ba0762017ce4b029547135cdb2cb8a8517271c61e8e4ade42ebe25b"
+    },
+    {
+      "path": "data/A/feature_comparisons/neighborhood_log_price_groups.csv",
+      "source": "evidence/task_a/feature_comparisons/neighborhood_log_price_groups.csv",
+      "sha256": "5ab8fb4ce08cd88c496c8e5b51dd0f90056f9907f3b3032fd06edacefeabf86a"
+    },
+    {
+      "path": "data/A/feature_comparisons/age_alternative_cv_comparison.csv",
+      "source": "evidence/task_a/feature_comparisons/age_alternative_cv_comparison.csv",
+      "sha256": "646d7091c6ab912c783a3ab9a25efe2278a0bfead766dd92aecfd8306078ccda"
+    },
+    {
+      "path": "data/A/feature_comparisons/single_feature_fold_metrics.csv",
+      "source": "evidence/task_a/feature_comparisons/single_feature_fold_metrics.csv",
+      "sha256": "96a25627ec7085b35e1d3c9a8987d8a620c29e01f1d1556d19271cc90b477854"
+    },
+    {
+      "path": "data/A/feature_comparisons/neighborhood_eta_squared.csv",
+      "source": "evidence/task_a/feature_comparisons/neighborhood_eta_squared.csv",
+      "sha256": "f80d90a591649cff4a8f31f58cc451d42b09f1cbba82ddc0ca0b2865fa84e613"
+    },
+    {
+      "path": "data/B/fold_metrics.csv",
+      "source": "evidence/task_b/fold_metrics.csv",
+      "sha256": "56ee0b4ed1308f29b39041f903ea890768f1c43e66221005551dd12d32138614"
+    },
+    {
+      "path": "data/B/model_comparison.csv",
+      "source": "evidence/task_b/model_comparison.csv",
+      "sha256": "0fb11f677c90240d5573ae037f386cf206101f33de2bb2be6753702e222339a9"
+    },
+    {
+      "path": "data/B/analysis_protocol.json",
+      "source": "evidence/task_b/analysis_protocol.json",
+      "sha256": "0c3d90f1be16cbec08bb823121044d8a9b52af35597678110f72155a5ce6e4a1"
+    },
+    {
+      "path": "data/B/fold_coefficients_ols_ridge.csv",
+      "source": "evidence/task_b/fold_coefficients_ols_ridge.csv",
+      "sha256": "a0c257944b27ea1951987934f262cbe86460504dda49b9726c3db8a3714736d9"
+    },
+    {
+      "path": "data/B/tuning.csv",
+      "source": "evidence/task_b/tuning.csv",
+      "sha256": "c95651ac1a6489f2b2069dfea531d88de57f4fc5f40772e281e1e3917a63562e"
+    },
+    {
+      "path": "data/B/model_size_results.csv",
+      "source": "evidence/task_b/model_size_results.csv",
+      "sha256": "33efaf45ca8e508ba8d44c6f28b9c7460d5b536d0692c1291943d3c34baa2643"
+    },
+    {
+      "path": "data/B/robustness/drop_one_ols.csv",
+      "source": "evidence/task_b/robustness/drop_one_ols.csv",
+      "sha256": "cfa5b5995e86af6eb4d1de9b912b1eee0bfa083420021ab9e13f1ee2b6ea4bf6"
+    },
+    {
+      "path": "data/B/robustness/bootstrap_expanded_grid.csv",
+      "source": "evidence/task_b/robustness/bootstrap_expanded_grid.csv",
+      "sha256": "3e25a9737f13feb509c33f1c508c8b1b510d70396018bc0319cdb1cca9e6820a"
+    },
+    {
+      "path": "data/B/robustness/leave_one_neighborhood_out.csv",
+      "source": "evidence/task_b/robustness/leave_one_neighborhood_out.csv",
+      "sha256": "635a039407f37b47b4b21de15867a8d00bccb9c2674c63a08bf97a6cb0a1ca85"
+    },
+    {
+      "path": "data/B/robustness/categorical_refit_coefficients.csv",
+      "source": "evidence/task_b/robustness/categorical_refit_coefficients.csv",
+      "sha256": "953ac23dd2b80277ab8adb34cd8cee5801ede1cd8a9aa8f2502bc5b8e5411bb7"
+    },
+    {
+      "path": "data/B/robustness/forward_candidates.csv",
+      "source": "evidence/task_b/robustness/forward_candidates.csv",
+      "sha256": "1678afd863d6744c311f4d636a7c224c91bafe8574e18a724c28cdd245ef5792"
+    },
+    {
+      "path": "data/B/robustness/forest_expanded_grid_folds.csv",
+      "source": "evidence/task_b/robustness/forest_expanded_grid_folds.csv",
+      "sha256": "a52552c581c42c9915fe8806a5ce5b2466b02db95469d8773c67425792a5b3d3"
+    },
+    {
+      "path": "data/B/robustness/secondary_core_ols.csv",
+      "source": "evidence/task_b/robustness/secondary_core_ols.csv",
+      "sha256": "5f800fbc9076d73f560be4321e05530610da84685847103a0ea52921da8a6942"
+    },
+    {
+      "path": "data/B/robustness/bootstrap_original_models.csv",
+      "source": "evidence/task_b/robustness/bootstrap_original_models.csv",
+      "sha256": "b09bf76761630194848d92776e6db04bdb46951a02d61299b9997c7dc1e0ece6"
+    },
+    {
+      "path": "data/B/robustness/nested_selection_metrics.csv",
+      "source": "evidence/task_b/robustness/nested_selection_metrics.csv",
+      "sha256": "a1069884b37e69c1a4dc6d5f9b98bbdf092e3ddc7d3b9ea822e1f9fa80fcb940"
+    },
+    {
+      "path": "data/B/robustness/nested_selection_folds.csv",
+      "source": "evidence/task_b/robustness/nested_selection_folds.csv",
+      "sha256": "f196750f6dd71a98932b9b4045587eb04e9ac9259e5424853559c441d53e9e34"
+    },
+    {
+      "path": "data/B/robustness/robustness_metrics.csv",
+      "source": "evidence/task_b/robustness/robustness_metrics.csv",
+      "sha256": "ba40ce8a1677af80445608fbb682b61488c5089f4ba817ed3956d1db2488e72f"
+    },
+    {
+      "path": "data/B/robustness/selection_frequency.csv",
+      "source": "evidence/task_b/robustness/selection_frequency.csv",
+      "sha256": "5b7f5f207839062f622e8cd6807043f0a623f7ff40eba001ee13dd1844250794"
+    },
+    {
+      "path": "data/B/robustness/modeling_choices.csv",
+      "source": "evidence/task_b/robustness/modeling_choices.csv",
+      "sha256": "00edf6ff660c81e5699347942fe04c01ca2e84a4db76f978bb7894c27ac50701"
+    },
+    {
+      "path": "data/B/robustness/categorical_coefficient_variability.csv",
+      "source": "evidence/task_b/robustness/categorical_coefficient_variability.csv",
+      "sha256": "eeb4358f9415efd2beb4bc66cb467153f9dce83d99bdda3afefe90501e5fb7d0"
+    },
+    {
+      "path": "data/C/overall_metrics.csv",
+      "source": "evidence/task_c/overall_metrics.csv",
+      "sha256": "6acd33e6f25158cb974a4f2f1c4326a38cd0b520942834e0616583490efdd82f"
+    },
+    {
+      "path": "data/C/nested_metrics.csv",
+      "source": "evidence/task_c/nested_metrics.csv",
+      "sha256": "1d8763648679f22b95ad1cc9a3ba12759f32cd97cf7cbb8c090f8c13f441c6a9"
+    },
+    {
+      "path": "data/C/bootstrap_expanded_grid.csv",
+      "source": "evidence/task_c/bootstrap_expanded_grid.csv",
+      "sha256": "dd558098c1d96acf40f52411b42a93d537429ee1af4bbf3e3f0a74b41da6b7d8"
+    },
+    {
+      "path": "data/C/forest_expanded_grid.csv",
+      "source": "evidence/task_c/forest_expanded_grid.csv",
+      "sha256": "b95c0763242759cfbfa5c4d1c27efdc2e952f58c8fda5301ca2af4df00ecd554"
+    },
+    {
+      "path": "data/C/bootstrap_original.csv",
+      "source": "evidence/task_c/bootstrap_original.csv",
+      "sha256": "082d2b9c1c43fe4ddcd1e55b0ea560b09d7b170560141cd044d617e962004719"
+    },
+    {
+      "path": "data/C/categorical_level_counts.csv",
+      "source": "evidence/task_c/categorical_level_counts.csv",
+      "sha256": "de65434aa10cb16f1f76368a40d72613e486cdf5cee66b3867501fe623869794"
+    },
+    {
+      "path": "data/C/drop_one.csv",
+      "source": "evidence/task_c/drop_one.csv",
+      "sha256": "5f13150590f26c4be2fbaa2013c71690066c8c73df16baf7ef1571146433fd33"
+    },
+    {
+      "path": "data/C/numeric_coefficients.csv",
+      "source": "evidence/task_c/numeric_coefficients.csv",
+      "sha256": "6210c37b027adf2a211cc9c6d3fb1fa97e2e72e066211b609bfb3b555b659b0b"
+    },
+    {
+      "path": "data/C/lono_by_neighborhood.csv",
+      "source": "evidence/task_c/lono_by_neighborhood.csv",
+      "sha256": "8f676d6eeadceb9341626ba59b3e85a72c04401e15484fcd400544a383b2677b"
+    },
+    {
+      "path": "data/C/secondary_core.csv",
+      "source": "evidence/task_c/secondary_core.csv",
+      "sha256": "6622e2c4fd9872674b4539a7ee586c9b76ba234bbf11288a7652f0bb41beec04"
+    },
+    {
+      "path": "data/C/categorical_coefficients.csv",
+      "source": "evidence/task_c/categorical_coefficients.csv",
+      "sha256": "15c7610769fc3aa31eb303dfd0ce248cabbadf0e36c13fc3c84d3116f3e3997f"
+    },
+    {
+      "path": "data/C/categorical_coefficients_with_counts.csv",
+      "source": "evidence/task_c/categorical_coefficients_with_counts.csv",
+      "sha256": "801f531bfe3e7f6889a9427d8d12b2b5c811988963968c271dce187dbfdd3fdd"
+    },
+    {
+      "path": "data/C/calibration_bins.csv",
+      "source": "evidence/task_c/calibration_bins.csv",
+      "sha256": "6e666f5792078f97508051850f67a473b80abf1ab3b1628a966fb511cd5bd729"
+    },
+    {
+      "path": "data/C/residual_summary.csv",
+      "source": "evidence/task_c/residual_summary.csv",
+      "sha256": "9279e49d4d3a57bc9beb2b2b70f9da8815f6560aa89849f467c33967cc54e01d"
+    },
+    {
+      "path": "data/C/robustness_metrics.csv",
+      "source": "evidence/task_c/robustness_metrics.csv",
+      "sha256": "1dc3e96a6eeed2f09ac4588914bf6cd5c1bfc5acd12e6716d46a5d0a8c844707"
+    },
+    {
+      "path": "data/C/selection_frequency.csv",
+      "source": "evidence/task_c/selection_frequency.csv",
+      "sha256": "82acd695db3bf4a797acc30384188ae16196da0ec54c6fc343d72729f7d5fe72"
+    },
+    {
+      "path": "data/C/fold_consistency.csv",
+      "source": "evidence/task_c/fold_consistency.csv",
+      "sha256": "07524b64cce26324936dfd48c23717b49205ba3e9a7be151c34c690743ee4638"
+    },
+    {
+      "path": "data/C/modeling_choices.csv",
+      "source": "evidence/task_c/modeling_choices.csv",
+      "sha256": "e7c58eefc902b78ae4ed89b83022eadb592e89e58c4030a97e98e2521dc30da4"
+    },
+    {
+      "path": "data/C/actual_price_groups.csv",
+      "source": "evidence/task_c/actual_price_groups.csv",
+      "sha256": "6a4b15814dee6f56ab66477143829090ba3dda71beb7f472b89cdc4c7a5232df"
+    },
+    {
+      "path": "data/C/nested_folds.csv",
+      "source": "evidence/task_c/nested_folds.csv",
+      "sha256": "0f3ec64e3c29e9e78c0a8ea1fb7fd1baa4b8fde82b00a54cbd1cc9c472d5d782"
+    },
+    {
+      "path": "data/C/basement_contrasts.csv",
+      "source": "evidence/task_c/basement_contrasts.csv",
+      "sha256": "93bf075ece9bd0b28fef9135c29bc8ff5e713056011eb463f1a2ecdd77630e13"
+    },
+    {
+      "path": "data/C/neighborhood_oof_errors.csv",
+      "source": "evidence/task_c/neighborhood_oof_errors.csv",
+      "sha256": "52a42a889de1247dd2f1e5c5450ad4645d80f9bfb4d573cdc31f9e505adb3bbd"
+    },
+    {
+      "path": "data/C/lono_pooled.csv",
+      "source": "evidence/task_c/lono_pooled.csv",
+      "sha256": "9fbca761293dbb2f7fb61d4f50d5d3a40fcfdf9968c1c90e121b9929c8ddea6f"
+    },
+    {
+      "path": "data/C/prediction_accuracy_coverage.csv",
+      "source": "evidence/task_c/prediction_accuracy_coverage.csv",
+      "sha256": "44019648cf8adb8a4fce8cb4f9f7b478c24bf602c501d8eb23dd87421eae88ca"
+    },
+    {
+      "path": "data/D/final_fit_metadata.json",
+      "source": "evidence/task_d/final_fit_metadata.json",
+      "sha256": "8969bd5d0bc032264f69eebaaeeb3d67fba9d8dee31c9a38a206e22da97ace60"
+    },
+    {
+      "path": "data/D/frozen_protocol.json",
+      "source": "evidence/task_d/frozen_protocol.json",
+      "sha256": "632d7a1422620a6ef64f8d7bf5d38a5f32c61e80ef665ed9c0bafa4b875001a2"
+    },
+    {
+      "path": "data/D/independent_validation.json",
+      "source": "evidence/task_d/independent_validation.json",
+      "sha256": "c66daf37d9a20bafcf79a95fffe42c151513f19d5a833495823c81324aa7e9d0"
+    },
+    {
+      "path": "data/D/evaluation_status.json",
+      "source": "evidence/task_d/evaluation_status.json",
+      "sha256": "ac149e4520c45cfcbff47c604bed0b7ea5130cf59a7df82b399c26fa3b739dc2"
+    },
+    {
+      "path": "data/D/holdout_pairwise_bootstrap.csv",
+      "source": "evidence/task_d/holdout_pairwise_bootstrap.csv",
+      "sha256": "7270c895a2c9983259c716bc8edbfa7d6db1d690d189b8ef1078d333c6a1f384"
+    },
+    {
+      "path": "data/D/holdout_unseen_categories.csv",
+      "source": "evidence/task_d/holdout_unseen_categories.csv",
+      "sha256": "438d6f2338d394b409ce1d2b79f0659e50657697dae83b16265807d43a405856"
+    },
+    {
+      "path": "data/D/holdout_metrics.csv",
+      "source": "evidence/task_d/holdout_metrics.csv",
+      "sha256": "d10f865ba997c9a95f6d10d80ca19c5237329a418615397107b5ab0da5840ae6"
+    },
+    {
+      "path": "data/D/development_vs_holdout.csv",
+      "source": "evidence/task_d/development_vs_holdout.csv",
+      "sha256": "ae480bee21359060c2cc2c1328188f638a330c801ab352ea3df66bf791f8c517"
+    },
+    {
+      "path": "data/D/final_parameters.csv",
+      "source": "evidence/task_d/final_parameters.csv",
+      "sha256": "eca7dc7696ded09178a0946ebff1a4265a4cccafd8512a79453fb7358b03dfe4"
+    },
+    {
+      "path": "data/D/holdout_metric_intervals.csv",
+      "source": "evidence/task_d/holdout_metric_intervals.csv",
+      "sha256": "56f4c2465e11cdef67d43a17d40fd364b501ee62fc7d7083905323bbc9081d23"
+    },
+    {
+      "path": "data/figures/fig5_lono.png",
+      "source": "assets/figures/fig5_lono.png",
+      "sha256": "ff03d09fe3d2dfe54343a3d4888e77675b176f1bcde44a7ef44664b818628d67"
+    },
+    {
+      "path": "data/figures/fig3_development_holdout.png",
+      "source": "assets/figures/fig3_development_holdout.png",
+      "sha256": "bafc4079664df457b0ad8f94a7177a7eee4584b0a2cae89b7f092d77a8128792"
+    },
+    {
+      "path": "data/figures/fig1_feature_comparisons.png",
+      "source": "assets/figures/fig1_feature_comparisons.png",
+      "sha256": "34b9185d4a159967aa0bc5afbb79af9fe8f18f7097a88da675955394a0c3456a"
+    },
+    {
+      "path": "data/figures/fig2_forward_selection.png",
+      "source": "assets/figures/fig2_forward_selection.png",
+      "sha256": "cfe273e0dccb464dc75eee56aeff95045d8111be7583085b9e09e20ec719ed5e"
+    },
+    {
+      "path": "data/figures/fig4_calibration.png",
+      "source": "assets/figures/fig4_calibration.png",
+      "sha256": "bbc5d010dc7b3322bb8b00cbe7308d4bd8cf92279ba3fd55c1e9e9857233918d"
+    },
+    {
+      "path": "data/figures/fig6_holdout_differences.png",
+      "source": "assets/figures/fig6_holdout_differences.png",
+      "sha256": "ec9450319282ab8325104053e5c06e7e9839158d022e00de26d0c2097972351b"
+    },
+    {
+      "path": "data/A/cell_13_2.png",
+      "source": "original_dashboard/data/A/cell_13_2.png",
+      "sha256": "2ea2544f356861bd07e7bad9e72df7d8e6ca4b00d279150cd4e7ed9ab65306da"
+    },
+    {
+      "path": "data/A/cell_14_1.png",
+      "source": "original_dashboard/data/A/cell_14_1.png",
+      "sha256": "879ae52e5436309e43c7783a2be2c249877f393988173c02e4d1750ed2306962"
+    },
+    {
+      "path": "data/A/cell_17_0.png",
+      "source": "original_dashboard/data/A/cell_17_0.png",
+      "sha256": "aa641e0feb9d3a7ce3544bd11a710d12ab5865eb14d1077811c9743eaf86f0d6"
+    },
+    {
+      "path": "data/A/cell_21_1.png",
+      "source": "original_dashboard/data/A/cell_21_1.png",
+      "sha256": "10f2b8f1153f549fa5c93c596dc14de48ba406b0782a320f74da147e475b7dba"
+    },
+    {
+      "path": "data/A/cell_23_3.png",
+      "source": "original_dashboard/data/A/cell_23_3.png",
+      "sha256": "2c04c123ee951515e91b1eae1ea447dacac3130b1c32d6940afa9a784eaab75a"
+    },
+    {
+      "path": "data/A/cell_30_0.png",
+      "source": "original_dashboard/data/A/cell_30_0.png",
+      "sha256": "df27b1464911430c88fcc98e8bb0c19979fac2ca59e230fab354833d4c3eb4ad"
+    },
+    {
+      "path": "data/A/cell_32_1.png",
+      "source": "original_dashboard/data/A/cell_32_1.png",
+      "sha256": "320d5c3dc912487b6f5a6cf4a5181ef59926d79865e5bafadfa35bcacff37448"
+    },
+    {
+      "path": "data/A/cell_34_1.png",
+      "source": "original_dashboard/data/A/cell_34_1.png",
+      "sha256": "e800193117111f8231207fa908958c57442fb4e49e55a508fbca28ed7b74e587"
+    },
+    {
+      "path": "data/A/cell_36_3.png",
+      "source": "original_dashboard/data/A/cell_36_3.png",
+      "sha256": "1371b2e90abb8b8d256fc4a3ff660e8f1cb92a572b9136ccd926ef4eb84b851d"
+    },
+    {
+      "path": "data/A/cell_38_1.png",
+      "source": "original_dashboard/data/A/cell_38_1.png",
+      "sha256": "9b727e10b1c7b374b89c055ffbfe2a8a99fd0d0a38af71106559216169107b59"
+    },
+    {
+      "path": "data/A/cell_40_1.png",
+      "source": "original_dashboard/data/A/cell_40_1.png",
+      "sha256": "3ed595dc32c9fecb381c4fe5f121f058a1f3c2c32163cc706e00ae88bf29cf1b"
+    },
+    {
+      "path": "data/A/cell_8_1.png",
+      "source": "original_dashboard/data/A/cell_8_1.png",
+      "sha256": "5938ad58c664a5c12635710020a26132c47608d51a6601d157668956ba615626"
+    },
+    {
+      "path": "data/B/Model_Size_Results.csv",
+      "source": "original_dashboard/data/B/Model_Size_Results.csv",
+      "sha256": "33efaf45ca8e508ba8d44c6f28b9c7460d5b536d0692c1291943d3c34baa2643"
+    },
+    {
+      "path": "data/B/bootstrap_expanded_grid.csv",
+      "source": "original_dashboard/data/B/bootstrap_expanded_grid.csv",
+      "sha256": "3e25a9737f13feb509c33f1c508c8b1b510d70396018bc0319cdb1cca9e6820a"
+    },
+    {
+      "path": "data/B/bootstrap_original_models.csv",
+      "source": "original_dashboard/data/B/bootstrap_original_models.csv",
+      "sha256": "b09bf76761630194848d92776e6db04bdb46951a02d61299b9997c7dc1e0ece6"
+    },
+    {
+      "path": "data/B/categorical_coefficient_variability.csv",
+      "source": "original_dashboard/data/B/categorical_coefficient_variability.csv",
+      "sha256": "eeb4358f9415efd2beb4bc66cb467153f9dce83d99bdda3afefe90501e5fb7d0"
+    },
+    {
+      "path": "data/B/categorical_refit_coefficients.csv",
+      "source": "original_dashboard/data/B/categorical_refit_coefficients.csv",
+      "sha256": "953ac23dd2b80277ab8adb34cd8cee5801ede1cd8a9aa8f2502bc5b8e5411bb7"
+    },
+    {
+      "path": "data/B/drop_one_ols.csv",
+      "source": "original_dashboard/data/B/drop_one_ols.csv",
+      "sha256": "cfa5b5995e86af6eb4d1de9b912b1eee0bfa083420021ab9e13f1ee2b6ea4bf6"
+    },
+    {
+      "path": "data/B/forest_expanded_grid_folds.csv",
+      "source": "original_dashboard/data/B/forest_expanded_grid_folds.csv",
+      "sha256": "a52552c581c42c9915fe8806a5ce5b2466b02db95469d8773c67425792a5b3d3"
+    },
+    {
+      "path": "data/B/forest_expanded_grid_oof.csv",
+      "source": "original_dashboard/data/B/forest_expanded_grid_oof.csv",
+      "sha256": "d143ba3f11f4ed8aa6ae061ccd388c9ef36d2ca81457e1520ee691650ef8d514"
+    },
+    {
+      "path": "data/B/forward_candidates.csv",
+      "source": "original_dashboard/data/B/forward_candidates.csv",
+      "sha256": "1678afd863d6744c311f4d636a7c224c91bafe8574e18a724c28cdd245ef5792"
+    },
+    {
+      "path": "data/B/leave_one_neighborhood_out.csv",
+      "source": "original_dashboard/data/B/leave_one_neighborhood_out.csv",
+      "sha256": "635a039407f37b47b4b21de15867a8d00bccb9c2674c63a08bf97a6cb0a1ca85"
+    },
+    {
+      "path": "data/B/modeling_choices.csv",
+      "source": "original_dashboard/data/B/modeling_choices.csv",
+      "sha256": "00edf6ff660c81e5699347942fe04c01ca2e84a4db76f978bb7894c27ac50701"
+    },
+    {
+      "path": "data/B/nested_selection_folds.csv",
+      "source": "original_dashboard/data/B/nested_selection_folds.csv",
+      "sha256": "f196750f6dd71a98932b9b4045587eb04e9ac9259e5424853559c441d53e9e34"
+    },
+    {
+      "path": "data/B/nested_selection_metrics.csv",
+      "source": "original_dashboard/data/B/nested_selection_metrics.csv",
+      "sha256": "a1069884b37e69c1a4dc6d5f9b98bbdf092e3ddc7d3b9ea822e1f9fa80fcb940"
+    },
+    {
+      "path": "data/B/oof_predictions.csv",
+      "source": "original_dashboard/data/B/oof_predictions.csv",
+      "sha256": "8988158ba44847804a5ccaa1141b9bd3fc125690a29198abce4db565ef463c8f"
+    },
+    {
+      "path": "data/B/robustness_metrics.csv",
+      "source": "original_dashboard/data/B/robustness_metrics.csv",
+      "sha256": "ba40ce8a1677af80445608fbb682b61488c5089f4ba817ed3956d1db2488e72f"
+    },
+    {
+      "path": "data/B/secondary_core_ols.csv",
+      "source": "original_dashboard/data/B/secondary_core_ols.csv",
+      "sha256": "5f800fbc9076d73f560be4321e05530610da84685847103a0ea52921da8a6942"
+    },
+    {
+      "path": "data/B/selection_frequency.csv",
+      "source": "original_dashboard/data/B/selection_frequency.csv",
+      "sha256": "5b7f5f207839062f622e8cd6807043f0a623f7ff40eba001ee13dd1844250794"
+    },
+    {
+      "path": "data/C/C10_LONO_fair_comparison.png",
+      "source": "original_dashboard/data/C/C10_LONO_fair_comparison.png",
+      "sha256": "5ca82f90b69a2f7a9116960fd4ee838a81d5db98c578bb0defb647cf9424fa29"
+    },
+    {
+      "path": "data/C/C1_residual_diagnostics.png",
+      "source": "original_dashboard/data/C/C1_residual_diagnostics.png",
+      "sha256": "d5831e6483268b1f815f363f5a2df620776d59b0273c8d167499a7c199f1bbf1"
+    },
+    {
+      "path": "data/C/C2_actual_vs_predicted_and_dollar_residuals.png",
+      "source": "original_dashboard/data/C/C2_actual_vs_predicted_and_dollar_residuals.png",
+      "sha256": "9fc8ca73c71074bbd2332a06c1910a5a83e9e5a8b9a432c83c89226d7c7ad02b"
+    },
+    {
+      "path": "data/C/C3_MAE_USD_by_actual_price_group.png",
+      "source": "original_dashboard/data/C/C3_MAE_USD_by_actual_price_group.png",
+      "sha256": "3128ee4155ad698cfb75b7476f9d8ffe5bc9d43106111fa69e938ac3af5c09af"
+    },
+    {
+      "path": "data/C/C3_MAPE_pct_by_actual_price_group.png",
+      "source": "original_dashboard/data/C/C3_MAPE_pct_by_actual_price_group.png",
+      "sha256": "56f16b3b6b97ae3f414d942b619fa67fc75e125273202c5e51047c1a3c2b06e1"
+    },
+    {
+      "path": "data/C/C3_log_RMSE_by_actual_price_group.png",
+      "source": "original_dashboard/data/C/C3_log_RMSE_by_actual_price_group.png",
+      "sha256": "fd778a8de45515bd9bf9c7b92a17ba316c127622f3055b923b0545a6005670d8"
+    },
+    {
+      "path": "data/C/C4_original_price_group_trends.png",
+      "source": "original_dashboard/data/C/C4_original_price_group_trends.png",
+      "sha256": "dc609758d453a3456ac517723d7021093816bce086bd01ec6ddbfe6014c82c46"
+    },
+    {
+      "path": "data/C/C5_fold_consistency.png",
+      "source": "original_dashboard/data/C/C5_fold_consistency.png",
+      "sha256": "dfd23f9b943b79a134372838a403d4a4b9335e140dd0c19a6c0b2320e4a183da"
+    },
+    {
+      "path": "data/C/C6_bootstrap_MAE_USD.png",
+      "source": "original_dashboard/data/C/C6_bootstrap_MAE_USD.png",
+      "sha256": "d5437b4b0dc2b92461a3b50ef0842f035242ae3c4f9be0e0fb81fabadc14cd24"
+    },
+    {
+      "path": "data/C/C6_bootstrap_log_RMSE.png",
+      "source": "original_dashboard/data/C/C6_bootstrap_log_RMSE.png",
+      "sha256": "e731a12c51033b9f83ba851a07f53f587a76e742986f15e85d2494985f192ac8"
+    },
+    {
+      "path": "data/C/C7_numeric_coefficient_stability.png",
+      "source": "original_dashboard/data/C/C7_numeric_coefficient_stability.png",
+      "sha256": "db49b2dcd8fecbdd0a3d13e8d7a4e23153dcd30f1f84aba9e6a4b6af2db0fe99"
+    },
+    {
+      "path": "data/C/C8_categorical_coefficient_variability.png",
+      "source": "original_dashboard/data/C/C8_categorical_coefficient_variability.png",
+      "sha256": "bc7ff06c1d07ec94fe4fdcd2e1979ec2628c67e239ff2bcce3aa0eaeeb667dae"
+    },
+    {
+      "path": "data/C/C9_robustness_MAE_USD.png",
+      "source": "original_dashboard/data/C/C9_robustness_MAE_USD.png",
+      "sha256": "d598224bb352b9ff74777da3b22ed789bab751334f97ca44d9697c403d6d5213"
+    },
+    {
+      "path": "data/C/C9_robustness_log_RMSE.png",
+      "source": "original_dashboard/data/C/C9_robustness_log_RMSE.png",
+      "sha256": "b14bb39ad49d38c1ca72eb7b4a4d128c19e3cb5a84d9d7e20b80b608cd6df5e7"
+    },
+    {
+      "path": "data/C/drop_delta_MAE_USD.png",
+      "source": "original_dashboard/data/C/drop_delta_MAE_USD.png",
+      "sha256": "8ca885175ebbdae63193d417ccd72abae7a2c0e9aac00f23c3f9e0df931f7877"
+    },
+    {
+      "path": "data/C/drop_delta_log_RMSE.png",
+      "source": "original_dashboard/data/C/drop_delta_log_RMSE.png",
+      "sha256": "39e27c21be7beef3fe225ef4f78416b7a7a0a2fca37cedb7790773312ab68da5"
+    },
+    {
+      "path": "data/C/neighborhood_MAE_USD.png",
+      "source": "original_dashboard/data/C/neighborhood_MAE_USD.png",
+      "sha256": "993ad081a022b9beff70f9b93b8aa0604255ce11fef36de085a0fbc0532113bb"
+    },
+    {
+      "path": "data/C/neighborhood_MAPE_pct.png",
+      "source": "original_dashboard/data/C/neighborhood_MAPE_pct.png",
+      "sha256": "657d9a11c8b4014bc43fff2dd5e19c162d871bef5730cf6693f2388fb01617e2"
+    },
+    {
+      "path": "data/C/neighborhood_log_RMSE.png",
+      "source": "original_dashboard/data/C/neighborhood_log_RMSE.png",
+      "sha256": "841b7730befe20500edd2e8a90c4fd468b933ea80de3eb54f64e07a9b6d312d2"
+    },
+    {
+      "path": "data/C/predicted_price_calibration.png",
+      "source": "original_dashboard/data/C/predicted_price_calibration.png",
+      "sha256": "74d9b510c315cae16ae8ed869488c0201dd501b7f91305031f8fd1bbba624a75"
+    },
+    {
+      "path": "data/C/prediction_accuracy_coverage.png",
+      "source": "original_dashboard/data/C/prediction_accuracy_coverage.png",
+      "sha256": "4b7396c184041bded8fefed612de9a869ab50fd13762ffc6b2e9644408e64656"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+comparison_role,candidate,reference,metric,difference,ci_low,ci_high,interval_contains_zero,confidence_level,bootstrap_replicates
+Primary,Expanded OLS,Baseline OLS,log_RMSE,-0.04009096953237598,-0.05600711274142937,-0.02379173996067063,False,0.95,5000
+Primary,Expanded OLS,Baseline OLS,MAE_USD,-6188.676473898602,-8672.004980380025,-3835.0350442707886,False,0.95,5000
+Secondary,GAM,Expanded OLS,log_RMSE,-0.010191071717766342,-0.024242686273493845,0.0007829386758971996,True,0.95,5000
+Secondary,GAM,Expanded OLS,MAE_USD,-780.0387244023987,-2522.960677151715,659.1913705651158,True,0.95,5000
