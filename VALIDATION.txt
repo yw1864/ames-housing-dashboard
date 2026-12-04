@@ -1,0 +1,85 @@
+AMES DASHBOARD VALIDATION
+
+All eight pages passed Streamlit AppTest execution.
+65 page and widget interaction checks passed.
+39 PNG images passed Pillow integrity checks.
+150 evidence files passed SHA-256 checks.
+5,840 saved OOF prediction rows reproduce all five development metric tables.
+Shared IDs, folds, and outcomes align with latest Task A split metadata.
+Recorded holdout metric differences and intervals agree with Task D tables.
+The frozen specification and available holdout output hashes match.
+Original GitHub evidence verifier passed its 94-file check.
+No model was trained, tuned, or newly scored during this update.
+
+Test environment: Python 3.12, Streamlit 1.68.0, pandas 2.2.3, Plotly 7.2.0.
+Method: automated runtime / interaction checks. Browser visual inspection
+was not completed because the cloud browser could not reach the local preview.
+Holdout checks use saved aggregate evidence; this package does not contain
+row-level holdout predictions or independently recompute them from raw data.
+
+INTERACTIONS
+initial
+Overview
+overview_metric:log_RMSE
+overview_metric:MAE_USD
+overview_metric:MAPE_pct
+development assessment
+overview_metric:log_RMSE
+overview_metric:MAE_USD
+overview_metric:MAPE_pct
+22 px table font
+Task A · Data
+dimension:Size
+dimension:Quality
+dimension:Age
+dimension:Location
+Task A figure:Missing values
+Task A figure:Price distribution and log transformation
+Task A figure:Core feature relationships
+Task A figure:Baseline diagnostics
+Task A figure:Same-dimension alternatives
+Task A figure:Neighborhood
+Task A figure:Numerical relationships
+Task A figure:Conditional core relationships
+Task A figure:Candidate relationships
+Task A figure:Core ablation
+Task A figure:Interactions
+Task A figure:Categorical residual patterns
+Task B · Models
+models_metric:log_RMSE
+models_metric:MAE_USD
+models_metric:MAPE_pct
+Task C · Diagnostics
+diagnostics:Baseline OLS
+diagnostics:Expanded OLS
+diagnostics:Ridge
+diagnostics:Random forest
+diagnostics:GAM
+price_metric:MAE_USD
+price_metric:MAPE_pct
+price_metric:log_RMSE
+neighborhood_metric:MAE_USD
+neighborhood_metric:MAPE_pct
+neighborhood_metric:log_RMSE
+Robustness
+robustness_metric:log_RMSE
+robustness_metric:MAE_USD
+scenario:Original folds
+scenario:GrLivArea <= 4000
+scenario:Exclude Abnorml and Partial
+scenario:2006–08 train / 2009–10 test
+scenario:CV seed 11
+scenario:CV seed 42
+scenario:CV seed 101
+scenario:CV seed 2027
+scenario:CV seed 31415
+Final Holdout
+holdout_metric:log_RMSE
+holdout_metric:MAE_USD
+holdout_metric:MAPE_pct
+development_holdout_metric:log_RMSE
+development_holdout_metric:MAE_USD
+final_paired_metric:log_RMSE
+final_paired_metric:MAE_USD
+AI Integration
+Conclusion
