@@ -1,0 +1,2 @@
+n_development,min_YrSold,max_YrSold,HouseAge_YearBuilt_Pearson,RemodAge_YearRemodAdd_Pearson,max_abs_HouseAge_minus_YrSold_plus_YearBuilt,HouseAge_minus_YearBuilt_OOF_log_RMSE,RemodAge_minus_YearRemodAdd_OOF_log_RMSE
+1168,2006,2010,-0.9989845726862594,-0.9979297980680213,0.0,-0.0004085736288099717,-0.0008634856261802715
