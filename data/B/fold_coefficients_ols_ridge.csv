@@ -1,0 +1,381 @@
+model,fold,predictor,level,reference_category,coefficient,ridge_alpha
+Expanded OLS,1,Intercept,,,10.257693819254792,
+Expanded OLS,1,GrLivArea,,,0.00030546887481042997,
+Expanded OLS,1,OverallQual,,,0.07129838578115587,
+Expanded OLS,1,HouseAge,,,-0.003561374400685659,
+Expanded OLS,1,OverallCond,,,0.05208771239327098,
+Expanded OLS,1,GarageCars,,,0.07744764430181487,
+Expanded OLS,1,Neighborhood,Blueste,Blmngtn,-0.051670173055432055,
+Expanded OLS,1,Neighborhood,BrDale,Blmngtn,-0.09284400677678085,
+Expanded OLS,1,Neighborhood,BrkSide,Blmngtn,0.10710316058437819,
+Expanded OLS,1,Neighborhood,ClearCr,Blmngtn,0.16169050147859923,
+Expanded OLS,1,Neighborhood,CollgCr,Blmngtn,0.06920391205400298,
+Expanded OLS,1,Neighborhood,Crawfor,Blmngtn,0.21398525378822697,
+Expanded OLS,1,Neighborhood,Edwards,Blmngtn,0.05317997221358974,
+Expanded OLS,1,Neighborhood,Gilbert,Blmngtn,0.03909549547372094,
+Expanded OLS,1,Neighborhood,IDOTRR,Blmngtn,0.09919675823086942,
+Expanded OLS,1,Neighborhood,MeadowV,Blmngtn,-0.08126515656101384,
+Expanded OLS,1,Neighborhood,Mitchel,Blmngtn,0.04336014902656723,
+Expanded OLS,1,Neighborhood,NAmes,Blmngtn,0.07334459234023377,
+Expanded OLS,1,Neighborhood,NPkVill,Blmngtn,-0.054842553503033985,
+Expanded OLS,1,Neighborhood,NWAmes,Blmngtn,0.05798988127331159,
+Expanded OLS,1,Neighborhood,NoRidge,Blmngtn,0.11993981543614683,
+Expanded OLS,1,Neighborhood,NridgHt,Blmngtn,0.19778465652512447,
+Expanded OLS,1,Neighborhood,OldTown,Blmngtn,0.050759154206924936,
+Expanded OLS,1,Neighborhood,SWISU,Blmngtn,0.04605248500704268,
+Expanded OLS,1,Neighborhood,Sawyer,Blmngtn,0.05820549495358053,
+Expanded OLS,1,Neighborhood,SawyerW,Blmngtn,0.05226588659070685,
+Expanded OLS,1,Neighborhood,Somerst,Blmngtn,0.13440863023752536,
+Expanded OLS,1,Neighborhood,StoneBr,Blmngtn,0.24365118068556096,
+Expanded OLS,1,Neighborhood,Timber,Blmngtn,0.08255343083381889,
+Expanded OLS,1,Neighborhood,Veenker,Blmngtn,0.20578585226841273,
+Expanded OLS,1,BsmtExposure,Gd,Av,0.09115468067409606,
+Expanded OLS,1,BsmtExposure,Mn,Av,-0.024035688283302062,
+Expanded OLS,1,BsmtExposure,No,Av,-0.04722409955996605,
+Expanded OLS,1,BsmtExposure,Unknown,Av,-0.22720774228991372,
+Expanded OLS,1,MSZoning,FV,C (all),0.4886496914246253,
+Expanded OLS,1,MSZoning,RH,C (all),0.45207067580425936,
+Expanded OLS,1,MSZoning,RL,C (all),0.5480319173130419,
+Expanded OLS,1,MSZoning,RM,C (all),0.4486583181485519,
+Ridge,1,Intercept,,,10.313947733776924,0.1
+Ridge,1,GrLivArea,,,0.00030604598591725996,0.1
+Ridge,1,OverallQual,,,0.07155722031461251,0.1
+Ridge,1,HouseAge,,,-0.0035375452435905215,0.1
+Ridge,1,OverallCond,,,0.052347268985166465,0.1
+Ridge,1,GarageCars,,,0.07659775523243248,0.1
+Ridge,1,Neighborhood,Blueste,Blmngtn,-0.06679692091751577,0.1
+Ridge,1,Neighborhood,BrDale,Blmngtn,-0.11071809054332282,0.1
+Ridge,1,Neighborhood,BrkSide,Blmngtn,0.08836924970641429,0.1
+Ridge,1,Neighborhood,ClearCr,Blmngtn,0.14584103024106718,0.1
+Ridge,1,Neighborhood,CollgCr,Blmngtn,0.05527466403667112,0.1
+Ridge,1,Neighborhood,Crawfor,Blmngtn,0.1974309439968957,0.1
+Ridge,1,Neighborhood,Edwards,Blmngtn,0.037662254380274075,0.1
+Ridge,1,Neighborhood,Gilbert,Blmngtn,0.02529115441080339,0.1
+Ridge,1,Neighborhood,IDOTRR,Blmngtn,0.06815423003476989,0.1
+Ridge,1,Neighborhood,MeadowV,Blmngtn,-0.09914538570578028,0.1
+Ridge,1,Neighborhood,Mitchel,Blmngtn,0.028872525794321847,0.1
+Ridge,1,Neighborhood,NAmes,Blmngtn,0.05847531385171688,0.1
+Ridge,1,Neighborhood,NPkVill,Blmngtn,-0.06793471760569814,0.1
+Ridge,1,Neighborhood,NWAmes,Blmngtn,0.04335397397787575,0.1
+Ridge,1,Neighborhood,NoRidge,Blmngtn,0.10530240277639195,0.1
+Ridge,1,Neighborhood,NridgHt,Blmngtn,0.18371916243903272,0.1
+Ridge,1,Neighborhood,OldTown,Blmngtn,0.03093457451886262,0.1
+Ridge,1,Neighborhood,SWISU,Blmngtn,0.030061892080807222,0.1
+Ridge,1,Neighborhood,Sawyer,Blmngtn,0.04319410542189898,0.1
+Ridge,1,Neighborhood,SawyerW,Blmngtn,0.03828867839702487,0.1
+Ridge,1,Neighborhood,Somerst,Blmngtn,0.12312374842994667,0.1
+Ridge,1,Neighborhood,StoneBr,Blmngtn,0.22847293647833625,0.1
+Ridge,1,Neighborhood,Timber,Blmngtn,0.0685549438888762,0.1
+Ridge,1,Neighborhood,Veenker,Blmngtn,0.18853574286209895,0.1
+Ridge,1,BsmtExposure,Gd,Av,0.09157543213055393,0.1
+Ridge,1,BsmtExposure,Mn,Av,-0.023355821071137137,0.1
+Ridge,1,BsmtExposure,No,Av,-0.04667542115242508,0.1
+Ridge,1,BsmtExposure,Unknown,Av,-0.22452695824808375,0.1
+Ridge,1,MSZoning,FV,C (all),0.4397518425797422,0.1
+Ridge,1,MSZoning,RH,C (all),0.4011377972341906,0.1
+Ridge,1,MSZoning,RL,C (all),0.5025978898312491,0.1
+Ridge,1,MSZoning,RM,C (all),0.4074289923200189,0.1
+Expanded OLS,2,Intercept,,,10.40657615639541,
+Expanded OLS,2,GrLivArea,,,0.0002659742890137298,
+Expanded OLS,2,OverallQual,,,0.07072996482263365,
+Expanded OLS,2,HouseAge,,,-0.0031941870380884606,
+Expanded OLS,2,OverallCond,,,0.055011256358786446,
+Expanded OLS,2,GarageCars,,,0.07585267471422377,
+Expanded OLS,2,Neighborhood,Blueste,Blmngtn,-0.10206921194122964,
+Expanded OLS,2,Neighborhood,BrDale,Blmngtn,-0.10671945835930287,
+Expanded OLS,2,Neighborhood,BrkSide,Blmngtn,0.04594835197740057,
+Expanded OLS,2,Neighborhood,ClearCr,Blmngtn,0.12511544851596376,
+Expanded OLS,2,Neighborhood,CollgCr,Blmngtn,0.06552925675238958,
+Expanded OLS,2,Neighborhood,Crawfor,Blmngtn,0.18217083887636087,
+Expanded OLS,2,Neighborhood,Edwards,Blmngtn,-0.031229089785195646,
+Expanded OLS,2,Neighborhood,Gilbert,Blmngtn,0.02870911060584385,
+Expanded OLS,2,Neighborhood,IDOTRR,Blmngtn,-0.01994515653337007,
+Expanded OLS,2,Neighborhood,MeadowV,Blmngtn,-0.14831695013947171,
+Expanded OLS,2,Neighborhood,Mitchel,Blmngtn,0.022651902588746737,
+Expanded OLS,2,Neighborhood,NAmes,Blmngtn,0.04260117592257851,
+Expanded OLS,2,Neighborhood,NPkVill,Blmngtn,-0.07107464257743583,
+Expanded OLS,2,Neighborhood,NWAmes,Blmngtn,0.034477570533840464,
+Expanded OLS,2,Neighborhood,NoRidge,Blmngtn,0.1654453425782259,
+Expanded OLS,2,Neighborhood,NridgHt,Blmngtn,0.21766940830958276,
+Expanded OLS,2,Neighborhood,OldTown,Blmngtn,-0.011816915275138779,
+Expanded OLS,2,Neighborhood,SWISU,Blmngtn,0.026869740208101903,
+Expanded OLS,2,Neighborhood,Sawyer,Blmngtn,0.033660913794849735,
+Expanded OLS,2,Neighborhood,SawyerW,Blmngtn,0.06177265748964853,
+Expanded OLS,2,Neighborhood,Somerst,Blmngtn,0.15464199329463407,
+Expanded OLS,2,Neighborhood,StoneBr,Blmngtn,0.2598582848322957,
+Expanded OLS,2,Neighborhood,Timber,Blmngtn,0.0903615362809224,
+Expanded OLS,2,Neighborhood,Veenker,Blmngtn,0.18562632958989642,
+Expanded OLS,2,BsmtExposure,Gd,Av,0.07108759359002778,
+Expanded OLS,2,BsmtExposure,Mn,Av,-0.00018386370045646804,
+Expanded OLS,2,BsmtExposure,No,Av,-0.03918544911568894,
+Expanded OLS,2,BsmtExposure,Unknown,Av,-0.20276611627180954,
+Expanded OLS,2,MSZoning,FV,C (all),0.3730469892883858,
+Expanded OLS,2,MSZoning,RH,C (all),0.30502927806325636,
+Expanded OLS,2,MSZoning,RL,C (all),0.4411670119794508,
+Expanded OLS,2,MSZoning,RM,C (all),0.3757269414705628,
+Ridge,2,Intercept,,,10.54210755240642,0.5623413251903491
+Ridge,2,GrLivArea,,,0.0002661799187746692,0.5623413251903491
+Ridge,2,OverallQual,,,0.07269201753086996,0.5623413251903491
+Ridge,2,HouseAge,,,-0.003186482378610929,0.5623413251903491
+Ridge,2,OverallCond,,,0.055584726226812105,0.5623413251903491
+Ridge,2,GarageCars,,,0.07465422282239792,0.5623413251903491
+Ridge,2,Neighborhood,Blueste,Blmngtn,-0.10562698829925916,0.5623413251903491
+Ridge,2,Neighborhood,BrDale,Blmngtn,-0.12937527197522802,0.5623413251903491
+Ridge,2,Neighborhood,BrkSide,Blmngtn,0.013941879148295002,0.5623413251903491
+Ridge,2,Neighborhood,ClearCr,Blmngtn,0.09341543962813662,0.5623413251903491
+Ridge,2,Neighborhood,CollgCr,Blmngtn,0.03546753660423182,0.5623413251903491
+Ridge,2,Neighborhood,Crawfor,Blmngtn,0.14838683177040718,0.5623413251903491
+Ridge,2,Neighborhood,Edwards,Blmngtn,-0.0597016351139763,0.5623413251903491
+Ridge,2,Neighborhood,Gilbert,Blmngtn,-0.0008050065472434404,0.5623413251903491
+Ridge,2,Neighborhood,IDOTRR,Blmngtn,-0.07627279714643971,0.5623413251903491
+Ridge,2,Neighborhood,MeadowV,Blmngtn,-0.1713106577809976,0.5623413251903491
+Ridge,2,Neighborhood,Mitchel,Blmngtn,-0.005778006034503015,0.5623413251903491
+Ridge,2,Neighborhood,NAmes,Blmngtn,0.013384292950628393,0.5623413251903491
+Ridge,2,Neighborhood,NPkVill,Blmngtn,-0.09306459110169539,0.5623413251903491
+Ridge,2,Neighborhood,NWAmes,Blmngtn,0.004337750618888558,0.5623413251903491
+Ridge,2,Neighborhood,NoRidge,Blmngtn,0.1307944156828182,0.5623413251903491
+Ridge,2,Neighborhood,NridgHt,Blmngtn,0.18368254833388536,0.5623413251903491
+Ridge,2,Neighborhood,OldTown,Blmngtn,-0.046306296242943225,0.5623413251903491
+Ridge,2,Neighborhood,SWISU,Blmngtn,-0.001077133805714432,0.5623413251903491
+Ridge,2,Neighborhood,Sawyer,Blmngtn,0.005326146981518412,0.5623413251903491
+Ridge,2,Neighborhood,SawyerW,Blmngtn,0.031855695481471547,0.5623413251903491
+Ridge,2,Neighborhood,Somerst,Blmngtn,0.12835808515051922,0.5623413251903491
+Ridge,2,Neighborhood,StoneBr,Blmngtn,0.220698932923259,0.5623413251903491
+Ridge,2,Neighborhood,Timber,Blmngtn,0.059286675372759876,0.5623413251903491
+Ridge,2,Neighborhood,Veenker,Blmngtn,0.14628149100121246,0.5623413251903491
+Ridge,2,BsmtExposure,Gd,Av,0.07134860640957166,0.5623413251903491
+Ridge,2,BsmtExposure,Mn,Av,0.0006736730146611103,0.5623413251903491
+Ridge,2,BsmtExposure,No,Av,-0.03739760213665743,0.5623413251903491
+Ridge,2,BsmtExposure,Unknown,Av,-0.19271549838507296,0.5623413251903491
+Ridge,2,MSZoning,FV,C (all),0.24440683830792104,0.5623413251903491
+Ridge,2,MSZoning,RH,C (all),0.17195247925874332,0.5623413251903491
+Ridge,2,MSZoning,RL,C (all),0.32023491294393425,0.5623413251903491
+Ridge,2,MSZoning,RM,C (all),0.25834253121544665,0.5623413251903491
+Expanded OLS,3,Intercept,,,10.201975774785327,
+Expanded OLS,3,GrLivArea,,,0.0002582408318643211,
+Expanded OLS,3,OverallQual,,,0.07642709272218158,
+Expanded OLS,3,HouseAge,,,-0.00323925603554548,
+Expanded OLS,3,OverallCond,,,0.053075076030602374,
+Expanded OLS,3,GarageCars,,,0.07864414138244281,
+Expanded OLS,3,Neighborhood,Blueste,Blmngtn,-0.14303474548109582,
+Expanded OLS,3,Neighborhood,BrDale,Blmngtn,-0.1364962482417005,
+Expanded OLS,3,Neighborhood,BrkSide,Blmngtn,0.0894490067042561,
+Expanded OLS,3,Neighborhood,ClearCr,Blmngtn,0.1775831287681881,
+Expanded OLS,3,Neighborhood,CollgCr,Blmngtn,0.06329652357019981,
+Expanded OLS,3,Neighborhood,Crawfor,Blmngtn,0.19659340554624738,
+Expanded OLS,3,Neighborhood,Edwards,Blmngtn,8.464661666164521e-05,
+Expanded OLS,3,Neighborhood,Gilbert,Blmngtn,0.0264538142777124,
+Expanded OLS,3,Neighborhood,IDOTRR,Blmngtn,0.048444665005402274,
+Expanded OLS,3,Neighborhood,MeadowV,Blmngtn,-0.11155013708714626,
+Expanded OLS,3,Neighborhood,Mitchel,Blmngtn,0.03787538154044133,
+Expanded OLS,3,Neighborhood,NAmes,Blmngtn,0.05562285508608698,
+Expanded OLS,3,Neighborhood,NPkVill,Blmngtn,-0.07566121293704595,
+Expanded OLS,3,Neighborhood,NWAmes,Blmngtn,0.03070238213115324,
+Expanded OLS,3,Neighborhood,NoRidge,Blmngtn,0.16238772278221042,
+Expanded OLS,3,Neighborhood,NridgHt,Blmngtn,0.22360089830565016,
+Expanded OLS,3,Neighborhood,OldTown,Blmngtn,0.02770896872459013,
+Expanded OLS,3,Neighborhood,SWISU,Blmngtn,0.02482580191098441,
+Expanded OLS,3,Neighborhood,Sawyer,Blmngtn,0.046637609475528696,
+Expanded OLS,3,Neighborhood,SawyerW,Blmngtn,0.055302014930991655,
+Expanded OLS,3,Neighborhood,Somerst,Blmngtn,0.16166491477428105,
+Expanded OLS,3,Neighborhood,StoneBr,Blmngtn,0.2535504138095961,
+Expanded OLS,3,Neighborhood,Timber,Blmngtn,0.10535147904996335,
+Expanded OLS,3,Neighborhood,Veenker,Blmngtn,0.1794816824592076,
+Expanded OLS,3,BsmtExposure,Gd,Av,0.07162300907091894,
+Expanded OLS,3,BsmtExposure,Mn,Av,-0.009553272676860179,
+Expanded OLS,3,BsmtExposure,No,Av,-0.030753035567505138,
+Expanded OLS,3,BsmtExposure,Unknown,Av,-0.1901060299117014,
+Expanded OLS,3,MSZoning,FV,C (all),0.5290248514721648,
+Expanded OLS,3,MSZoning,RH,C (all),0.4808990902631227,
+Expanded OLS,3,MSZoning,RL,C (all),0.6213255857961295,
+Expanded OLS,3,MSZoning,RM,C (all),0.5421079982384244,
+Ridge,3,Intercept,,,10.261978615550529,0.1
+Ridge,3,GrLivArea,,,0.00025866419215652943,0.1
+Ridge,3,OverallQual,,,0.07675458046534966,0.1
+Ridge,3,HouseAge,,,-0.003226437996403775,0.1
+Ridge,3,OverallCond,,,0.05345187756688719,0.1
+Ridge,3,GarageCars,,,0.0783307505088159,0.1
+Ridge,3,Neighborhood,Blueste,Blmngtn,-0.14521461003322117,0.1
+Ridge,3,Neighborhood,BrDale,Blmngtn,-0.15167336073311816,0.1
+Ridge,3,Neighborhood,BrkSide,Blmngtn,0.07366837525019654,0.1
+Ridge,3,Neighborhood,ClearCr,Blmngtn,0.16447025071511323,0.1
+Ridge,3,Neighborhood,CollgCr,Blmngtn,0.05108186964275242,0.1
+Ridge,3,Neighborhood,Crawfor,Blmngtn,0.18271452366076396,0.1
+Ridge,3,Neighborhood,Edwards,Blmngtn,-0.012594566322778314,0.1
+Ridge,3,Neighborhood,Gilbert,Blmngtn,0.014387597720364076,0.1
+Ridge,3,Neighborhood,IDOTRR,Blmngtn,0.02130980040366942,0.1
+Ridge,3,Neighborhood,MeadowV,Blmngtn,-0.12644827437023512,0.1
+Ridge,3,Neighborhood,Mitchel,Blmngtn,0.02538120773216942,0.1
+Ridge,3,Neighborhood,NAmes,Blmngtn,0.043196653454074564,0.1
+Ridge,3,Neighborhood,NPkVill,Blmngtn,-0.08657409925537977,0.1
+Ridge,3,Neighborhood,NWAmes,Blmngtn,0.017887583200256393,0.1
+Ridge,3,Neighborhood,NoRidge,Blmngtn,0.14912502664001243,0.1
+Ridge,3,Neighborhood,NridgHt,Blmngtn,0.2108350559938912,0.1
+Ridge,3,Neighborhood,OldTown,Blmngtn,0.009895213435036403,0.1
+Ridge,3,Neighborhood,SWISU,Blmngtn,0.012140716715024783,0.1
+Ridge,3,Neighborhood,Sawyer,Blmngtn,0.034118276064485385,0.1
+Ridge,3,Neighborhood,SawyerW,Blmngtn,0.04300601466248298,0.1
+Ridge,3,Neighborhood,Somerst,Blmngtn,0.15206841309060284,0.1
+Ridge,3,Neighborhood,StoneBr,Blmngtn,0.23967171106016824,0.1
+Ridge,3,Neighborhood,Timber,Blmngtn,0.09286975019729032,0.1
+Ridge,3,Neighborhood,Veenker,Blmngtn,0.16430382485738027,0.1
+Ridge,3,BsmtExposure,Gd,Av,0.07152072067103643,0.1
+Ridge,3,BsmtExposure,Mn,Av,-0.009653913501879177,0.1
+Ridge,3,BsmtExposure,No,Av,-0.030334201584132258,0.1
+Ridge,3,BsmtExposure,Unknown,Av,-0.18825056452917985,0.1
+Ridge,3,MSZoning,FV,C (all),0.47284688998250574,0.1
+Ridge,3,MSZoning,RH,C (all),0.4212616586091972,0.1
+Ridge,3,MSZoning,RL,C (all),0.5688483477026985,0.1
+Ridge,3,MSZoning,RM,C (all),0.49389666218160583,0.1
+Expanded OLS,4,Intercept,,,10.356291246755294,
+Expanded OLS,4,GrLivArea,,,0.0002635349485788064,
+Expanded OLS,4,OverallQual,,,0.07360529287935075,
+Expanded OLS,4,HouseAge,,,-0.0028874652451521855,
+Expanded OLS,4,OverallCond,,,0.04836388726719321,
+Expanded OLS,4,GarageCars,,,0.08100596143921417,
+Expanded OLS,4,Neighborhood,Blueste,Blmngtn,-0.04270013678606081,
+Expanded OLS,4,Neighborhood,BrDale,Blmngtn,-0.10245334009981166,
+Expanded OLS,4,Neighborhood,BrkSide,Blmngtn,0.10870780241992062,
+Expanded OLS,4,Neighborhood,ClearCr,Blmngtn,0.17544821077234152,
+Expanded OLS,4,Neighborhood,CollgCr,Blmngtn,0.097494077289041,
+Expanded OLS,4,Neighborhood,Crawfor,Blmngtn,0.21629062568425694,
+Expanded OLS,4,Neighborhood,Edwards,Blmngtn,0.013465268981229121,
+Expanded OLS,4,Neighborhood,Gilbert,Blmngtn,0.05718972009796058,
+Expanded OLS,4,Neighborhood,IDOTRR,Blmngtn,0.03821528424104102,
+Expanded OLS,4,Neighborhood,MeadowV,Blmngtn,-0.08077718192646977,
+Expanded OLS,4,Neighborhood,Mitchel,Blmngtn,0.06782412273784386,
+Expanded OLS,4,Neighborhood,NAmes,Blmngtn,0.07242255202131942,
+Expanded OLS,4,Neighborhood,NPkVill,Blmngtn,-0.04379897200939829,
+Expanded OLS,4,Neighborhood,NWAmes,Blmngtn,0.06454004207815006,
+Expanded OLS,4,Neighborhood,NoRidge,Blmngtn,0.18629806094459997,
+Expanded OLS,4,Neighborhood,NridgHt,Blmngtn,0.2500149246616208,
+Expanded OLS,4,Neighborhood,OldTown,Blmngtn,0.0457905276808243,
+Expanded OLS,4,Neighborhood,SWISU,Blmngtn,0.05587886757608454,
+Expanded OLS,4,Neighborhood,Sawyer,Blmngtn,0.05471508854770429,
+Expanded OLS,4,Neighborhood,SawyerW,Blmngtn,0.09403213567962702,
+Expanded OLS,4,Neighborhood,Somerst,Blmngtn,0.1712498660007857,
+Expanded OLS,4,Neighborhood,StoneBr,Blmngtn,0.27686535299571124,
+Expanded OLS,4,Neighborhood,Timber,Blmngtn,0.13610069192670357,
+Expanded OLS,4,Neighborhood,Veenker,Blmngtn,0.19563086073514432,
+Expanded OLS,4,BsmtExposure,Gd,Av,0.09223416068981458,
+Expanded OLS,4,BsmtExposure,Mn,Av,0.004024664627759536,
+Expanded OLS,4,BsmtExposure,No,Av,-0.02947542283882331,
+Expanded OLS,4,BsmtExposure,Unknown,Av,-0.1971719122922268,
+Expanded OLS,4,MSZoning,FV,C (all),0.3984453277630094,
+Expanded OLS,4,MSZoning,RH,C (all),0.34185550466065,
+Expanded OLS,4,MSZoning,RL,C (all),0.45919487051277513,
+Expanded OLS,4,MSZoning,RM,C (all),0.3639136328948643,
+Ridge,4,Intercept,,,10.40523930452902,0.1
+Ridge,4,GrLivArea,,,0.00026392424976847203,0.1
+Ridge,4,OverallQual,,,0.07393547906545829,0.1
+Ridge,4,HouseAge,,,-0.0028629987783500024,0.1
+Ridge,4,OverallCond,,,0.04856902053838041,0.1
+Ridge,4,GarageCars,,,0.08027128673152722,0.1
+Ridge,4,Neighborhood,Blueste,Blmngtn,-0.06339529422657303,0.1
+Ridge,4,Neighborhood,BrDale,Blmngtn,-0.12479526151543793,0.1
+Ridge,4,Neighborhood,BrkSide,Blmngtn,0.08428190021131361,0.1
+Ridge,4,Neighborhood,ClearCr,Blmngtn,0.15331618473090317,0.1
+Ridge,4,Neighborhood,CollgCr,Blmngtn,0.07705808842473438,0.1
+Ridge,4,Neighborhood,Crawfor,Blmngtn,0.19350221228913841,0.1
+Ridge,4,Neighborhood,Edwards,Blmngtn,-0.008292408662196401,0.1
+Ridge,4,Neighborhood,Gilbert,Blmngtn,0.03688556574638114,0.1
+Ridge,4,Neighborhood,IDOTRR,Blmngtn,0.004806365612885915,0.1
+Ridge,4,Neighborhood,MeadowV,Blmngtn,-0.10356737812941415,0.1
+Ridge,4,Neighborhood,Mitchel,Blmngtn,0.046972359099518454,0.1
+Ridge,4,Neighborhood,NAmes,Blmngtn,0.051138897459045096,0.1
+Ridge,4,Neighborhood,NPkVill,Blmngtn,-0.06286093105538249,0.1
+Ridge,4,Neighborhood,NWAmes,Blmngtn,0.043435439252461946,0.1
+Ridge,4,Neighborhood,NoRidge,Blmngtn,0.16497232910728674,0.1
+Ridge,4,Neighborhood,NridgHt,Blmngtn,0.2293168170490207,0.1
+Ridge,4,Neighborhood,OldTown,Blmngtn,0.020255746981544125,0.1
+Ridge,4,Neighborhood,SWISU,Blmngtn,0.03356673888171519,0.1
+Ridge,4,Neighborhood,Sawyer,Blmngtn,0.03340997017164224,0.1
+Ridge,4,Neighborhood,SawyerW,Blmngtn,0.0733578558200784,0.1
+Ridge,4,Neighborhood,Somerst,Blmngtn,0.15275926229588066,0.1
+Ridge,4,Neighborhood,StoneBr,Blmngtn,0.2543996583368704,0.1
+Ridge,4,Neighborhood,Timber,Blmngtn,0.11520051366473466,0.1
+Ridge,4,Neighborhood,Veenker,Blmngtn,0.17277070419723226,0.1
+Ridge,4,BsmtExposure,Gd,Av,0.09254986210864154,0.1
+Ridge,4,BsmtExposure,Mn,Av,0.004324629954906016,0.1
+Ridge,4,BsmtExposure,No,Av,-0.028980448315497963,0.1
+Ridge,4,BsmtExposure,Unknown,Av,-0.19514431605760932,0.1
+Ridge,4,MSZoning,FV,C (all),0.3642598409451391,0.1
+Ridge,4,MSZoning,RH,C (all),0.30676120832563814,0.1
+Ridge,4,MSZoning,RL,C (all),0.4275301492708149,0.1
+Ridge,4,MSZoning,RM,C (all),0.33535355921078586,0.1
+Expanded OLS,5,Intercept,,,10.363639008583693,
+Expanded OLS,5,GrLivArea,,,0.0002682352350025458,
+Expanded OLS,5,OverallQual,,,0.06327247918408574,
+Expanded OLS,5,HouseAge,,,-0.0033750202841739637,
+Expanded OLS,5,OverallCond,,,0.051799941724873885,
+Expanded OLS,5,GarageCars,,,0.08902077251134771,
+Expanded OLS,5,Neighborhood,Blueste,Blmngtn,-0.0028325403891559385,
+Expanded OLS,5,Neighborhood,BrDale,Blmngtn,-0.1027750527734804,
+Expanded OLS,5,Neighborhood,BrkSide,Blmngtn,0.08554959334144305,
+Expanded OLS,5,Neighborhood,ClearCr,Blmngtn,0.14431150205205773,
+Expanded OLS,5,Neighborhood,CollgCr,Blmngtn,0.06748969201618943,
+Expanded OLS,5,Neighborhood,Crawfor,Blmngtn,0.20468053394481434,
+Expanded OLS,5,Neighborhood,Edwards,Blmngtn,0.005499046557124646,
+Expanded OLS,5,Neighborhood,Gilbert,Blmngtn,0.04112389088994754,
+Expanded OLS,5,Neighborhood,IDOTRR,Blmngtn,0.01935776602741018,
+Expanded OLS,5,Neighborhood,MeadowV,Blmngtn,-0.09659733060523312,
+Expanded OLS,5,Neighborhood,Mitchel,Blmngtn,0.04216210509680917,
+Expanded OLS,5,Neighborhood,NAmes,Blmngtn,0.049498760933795696,
+Expanded OLS,5,Neighborhood,NPkVill,Blmngtn,-0.06604540892981979,
+Expanded OLS,5,Neighborhood,NWAmes,Blmngtn,0.04368346243082325,
+Expanded OLS,5,Neighborhood,NoRidge,Blmngtn,0.14636580709785132,
+Expanded OLS,5,Neighborhood,NridgHt,Blmngtn,0.2573849631437275,
+Expanded OLS,5,Neighborhood,OldTown,Blmngtn,0.048470582462010456,
+Expanded OLS,5,Neighborhood,SWISU,Blmngtn,0.02590259768606068,
+Expanded OLS,5,Neighborhood,Sawyer,Blmngtn,0.044568609891758454,
+Expanded OLS,5,Neighborhood,SawyerW,Blmngtn,0.0595274774427747,
+Expanded OLS,5,Neighborhood,Somerst,Blmngtn,0.13864786606232465,
+Expanded OLS,5,Neighborhood,StoneBr,Blmngtn,0.2653203292376371,
+Expanded OLS,5,Neighborhood,Timber,Blmngtn,0.10392920221739255,
+Expanded OLS,5,Neighborhood,Veenker,Blmngtn,0.1940341788211397,
+Expanded OLS,5,BsmtExposure,Gd,Av,0.08680127037847227,
+Expanded OLS,5,BsmtExposure,Mn,Av,0.003113034426450572,
+Expanded OLS,5,BsmtExposure,No,Av,-0.02621477626310821,
+Expanded OLS,5,BsmtExposure,Unknown,Av,-0.2066537987872549,
+Expanded OLS,5,MSZoning,FV,C (all),0.44107461429366673,
+Expanded OLS,5,MSZoning,RH,C (all),0.43724990307633793,
+Expanded OLS,5,MSZoning,RL,C (all),0.5086926878660708,
+Expanded OLS,5,MSZoning,RM,C (all),0.39909389568209047,
+Ridge,5,Intercept,,,10.515482604471972,0.5623413251903491
+Ridge,5,GrLivArea,,,0.0002701234552817561,0.5623413251903491
+Ridge,5,OverallQual,,,0.06459924710405819,0.5623413251903491
+Ridge,5,HouseAge,,,-0.003338577728911225,0.5623413251903491
+Ridge,5,OverallCond,,,0.0527006778050225,0.5623413251903491
+Ridge,5,GarageCars,,,0.0867754658971695,0.5623413251903491
+Ridge,5,Neighborhood,Blueste,Blmngtn,-0.03140447056403393,0.5623413251903491
+Ridge,5,Neighborhood,BrDale,Blmngtn,-0.14155864563160717,0.5623413251903491
+Ridge,5,Neighborhood,BrkSide,Blmngtn,0.04090622794540654,0.5623413251903491
+Ridge,5,Neighborhood,ClearCr,Blmngtn,0.10497913423221569,0.5623413251903491
+Ridge,5,Neighborhood,CollgCr,Blmngtn,0.03251142316855021,0.5623413251903491
+Ridge,5,Neighborhood,Crawfor,Blmngtn,0.16304393985993493,0.5623413251903491
+Ridge,5,Neighborhood,Edwards,Blmngtn,-0.03172402565585049,0.5623413251903491
+Ridge,5,Neighborhood,Gilbert,Blmngtn,0.006190428739084329,0.5623413251903491
+Ridge,5,Neighborhood,IDOTRR,Blmngtn,-0.062387393611627574,0.5623413251903491
+Ridge,5,Neighborhood,MeadowV,Blmngtn,-0.13537104808852327,0.5623413251903491
+Ridge,5,Neighborhood,Mitchel,Blmngtn,0.0066490121256824386,0.5623413251903491
+Ridge,5,Neighborhood,NAmes,Blmngtn,0.01329281229247699,0.5623413251903491
+Ridge,5,Neighborhood,NPkVill,Blmngtn,-0.09097129138602411,0.5623413251903491
+Ridge,5,Neighborhood,NWAmes,Blmngtn,0.007222833454225898,0.5623413251903491
+Ridge,5,Neighborhood,NoRidge,Blmngtn,0.1075261854857298,0.5623413251903491
+Ridge,5,Neighborhood,NridgHt,Blmngtn,0.21888672254298328,0.5623413251903491
+Ridge,5,Neighborhood,OldTown,Blmngtn,-0.0007262129765637585,0.5623413251903491
+Ridge,5,Neighborhood,SWISU,Blmngtn,-0.009529521323361021,0.5623413251903491
+Ridge,5,Neighborhood,Sawyer,Blmngtn,0.008381955561543636,0.5623413251903491
+Ridge,5,Neighborhood,SawyerW,Blmngtn,0.02461563750954504,0.5623413251903491
+Ridge,5,Neighborhood,Somerst,Blmngtn,0.11223688889951189,0.5623413251903491
+Ridge,5,Neighborhood,StoneBr,Blmngtn,0.22053015290017156,0.5623413251903491
+Ridge,5,Neighborhood,Timber,Blmngtn,0.06753646728493777,0.5623413251903491
+Ridge,5,Neighborhood,Veenker,Blmngtn,0.14627522420757225,0.5623413251903491
+Ridge,5,BsmtExposure,Gd,Av,0.08780987432522928,0.5623413251903491
+Ridge,5,BsmtExposure,Mn,Av,0.004114405077635229,0.5623413251903491
+Ridge,5,BsmtExposure,No,Av,-0.02431755802568922,0.5623413251903491
+Ridge,5,BsmtExposure,Unknown,Av,-0.19645507910641327,0.5623413251903491
+Ridge,5,MSZoning,FV,C (all),0.29755759391861036,0.5623413251903491
+Ridge,5,MSZoning,RH,C (all),0.27854493535215197,0.5623413251903491
+Ridge,5,MSZoning,RL,C (all),0.37803406934414957,0.5623413251903491
+Ridge,5,MSZoning,RM,C (all),0.278752170250972,0.5623413251903491

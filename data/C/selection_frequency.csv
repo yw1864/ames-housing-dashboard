@@ -1,0 +1,17 @@
+predictor,folds_selected,fraction
+GrLivArea,5,1.0
+HouseAge,5,1.0
+OverallQual,5,1.0
+GarageCars,5,1.0
+Neighborhood,5,1.0
+OverallCond,5,1.0
+BsmtFinType1,3,0.6
+MSZoning,3,0.6
+Functional,1,0.2
+MSSubClass,1,0.2
+Fireplaces,1,0.2
+BsmtFullBath,1,0.2
+KitchenAbvGr,1,0.2
+TotalBsmtSF,1,0.2
+BsmtFinSF1,1,0.2
+ScreenPorch,1,0.2

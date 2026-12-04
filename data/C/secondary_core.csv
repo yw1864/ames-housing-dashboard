@@ -1,0 +1,2 @@
+model,predictors,n_evaluated,log_RMSE,MAE_USD
+Six-predictor core OLS,GrLivArea|OverallQual|HouseAge|OverallCond|GarageCars|Neighborhood,1168,0.151009370210207,19852.61075431761
