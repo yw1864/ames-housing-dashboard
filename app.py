@@ -165,6 +165,32 @@ st.title("Ames Housing Analytics")
 st.caption("House Price Prediction: Feature Information, Model Complexity, and Reliability")
 
 if page == "Overview":
+    st.header("More housing information lowered prediction error")
+    st.write("We kept the same OLS method and compared three inputs with eight on the same 292 reserved sales. "
+             "Mean absolute error (MAE) is the average dollar size of a prediction miss; lower is better.")
+    improvement = baseline.MAE_USD - expanded.MAE_USD
+    st.metric("Reduction in average error per sale", f"${improvement:,.0f}")
+    headline = pd.DataFrame({
+        "Specification": ["Baseline OLS · 3 inputs", "Expanded OLS · 8 inputs"],
+        "MAE_USD": [baseline.MAE_USD, expanded.MAE_USD],
+    })
+    headline_fig = px.bar(headline, x="Specification", y="MAE_USD", color="Specification",
+                          text=[f"${v:,.0f}" for v in headline.MAE_USD],
+                          color_discrete_sequence=[MODEL_COLORS["Baseline OLS"], MODEL_COLORS["Expanded OLS"]],
+                          labels={"Specification": "OLS specification", "MAE_USD": "Mean absolute error ($)"})
+    headline_fig.update_traces(textposition="outside", cliponaxis=False,
+                               hovertemplate="%{x}<br>MAE: $%{y:,.2f}<extra></extra>")
+    headline_fig.update_layout(showlegend=False, height=340,
+                               yaxis=dict(rangemode="tozero", tickprefix="$", tickformat=",.0f"))
+    chart(headline_fig)
+    st.markdown(
+        "- **Does a more flexible model help?** GAM had the lowest observed holdout error, "
+        "but the paired 95% interval for its improvement over Expanded OLS includes zero.\n"
+        "- **Does the finding transfer to a new neighborhood?** In a separate development check "
+        "that left out whole neighborhoods, Expanded OLS with Neighborhood had higher average "
+        "dollar error than Baseline OLS."
+    )
+    st.subheader("Explore all five models")
     values = [("Housing sales", "1,460"), ("Development", "1,168"),
               ("Final holdout", "292"), ("Models", "5")]
     for column, (label, value) in zip(st.columns(4), values):
@@ -177,9 +203,6 @@ if page == "Overview":
     selected = holdout if assessment.startswith("Final") else dev
     bar(selected, "model", metric, title=assessment)
     results_table(selected[["model"] + METRICS], "overview_" + ("holdout" if assessment.startswith("Final") else "development"))
-    st.info(f"On the final holdout, expanded OLS reduced MAE by ${baseline.MAE_USD - expanded.MAE_USD:,.0f} per sale versus baseline. "
-            "Both planned paired intervals support this improvement. GAM has the lowest observed error, "
-            "but its additional advantage over expanded OLS remains uncertain.")
     st.caption("Fixed-input development OOF scores condition on development-wide feature selection. "
                "The final holdout uses 292 distinct sales after the model specifications were frozen.")
     source("Latest GitHub evidence: task_c/overall_metrics.csv and task_d/holdout_metrics.csv.")
@@ -191,6 +214,26 @@ elif page == "Task A · Data":
              "Preprocessing is fitted within training folds. All original rows are retained.")
     tab1, tab2, tab3 = st.tabs(["Feature evidence", "Data audit", "Original figures"])
     with tab1:
+        st.subheader("Follow-up: testing 9,139 three-predictor combinations")
+        st.write("Our original trio ranked first among all three-variable log-OLS models built from 39 "
+                 "numerical or fixed-ordinal candidates. This follow-up used the original five folds "
+                 "on 1,168 development sales, with preprocessing fitted inside each training fold. "
+                 "It did not use the 292 final holdout sales.")
+        table(pd.DataFrame({
+            "Three inputs": [
+                "GrLivArea + OverallQual + HouseAge",
+                "GrLivArea + OverallQual + YearBuilt",
+                "GrLivArea + OverallQual + Neighborhood",
+            ],
+            "Design columns (excluding intercept)": [3, 3, 26],
+            "Development OOF log-RMSE (lower is better)": ["0.182213", "0.182353", "0.170008"],
+        }))
+        st.caption("YearBuilt was nearly tied. The Neighborhood substitution was a separate check: "
+                   "its lower error used 26 design columns after encoding, so it was outside the "
+                   "three-column search. The ranking describes the tested pool, not the original "
+                   "selection procedure or the best possible three-input model.")
+        st.markdown(f"[Read the Task A follow-up in the research blog]({BLOG_URL}#three-predictor-audit)")
+        st.divider()
         st.subheader("Why these measurements?")
         candidates = read("A", "feature_comparisons/single_feature_cv_comparison")
         dimension = st.selectbox("Measurement dimension", ["Size", "Quality", "Age", "Location"])
